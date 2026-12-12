@@ -50,6 +50,7 @@ li small{color:var(--mut)}
   <label><input type="checkbox" id="auto"> 페이지 열면 자동 재생 (마지막 차트 이어서)</label>
   <label><input type="checkbox" id="shuf"> 섞어서 재생</label>
  </div>
+ <div class="st">화면을 끄거나 다른 앱을 써도 계속 들으려면 브레이브 설정 → 미디어 → <b>백그라운드 재생</b>을 켜 주세요. 이 탭을 닫으면 멈춥니다.</div>
  <input id="find" placeholder="전체 차트에서 가수·제목 찾기 (예: 아이유)" aria-label="검색" style="width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px">
  <div class="st" id="st"></div>
  <ol id="list"></ol>
@@ -59,7 +60,7 @@ li small{color:var(--mut)}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem('gp.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('gp.'+k,JSON.stringify(v))}catch(e){}}};
-let data={charts:[]},q=[],order=[],pos=-1,key='',player,ready=false,fails=0,pending=null;
+let data={charts:[]},q=[],order=[],pos=-1,key='',player,ready=false,fails=0,pending=null,userPaused=false;
 const src={"지니":"뮤직","멜론":"멜론","벅스":"벅스"};
 
 function setChart(k,start,autoplay){
@@ -80,7 +81,7 @@ function render(){
  $('list').innerHTML=q.map((s,i)=>`<li data-i="${i}" class="${i===cur?'cur':''}"><span class="n">${i+1}</span><span>${i===cur?'▶ ':''}${esc(s.title)} <small>${esc(s.artist)}</small></span></li>`).join('');
 }
 function play(p){
- if(!q.length)return;pos=(p%order.length+order.length)%order.length;const s=q[order[pos]];
+ if(!q.length)return;userPaused=false;pos=(p%order.length+order.length)%order.length;const s=q[order[pos]];
  store.set('pos',pos);
  $('now').innerHTML=`${esc(s.title)}<small>${esc(s.artist)} · ${pos+1}/${q.length}</small>`;
  document.title=s.title+' - '+s.artist;
@@ -89,13 +90,18 @@ function play(p){
  render();const el=$('list').querySelector('.cur');if(el)el.scrollIntoView({block:'nearest'});
 }
 const next=()=>play(pos+1),prev=()=>play(pos-1);
+const pauseU=()=>{userPaused=true;ready&&player.pauseVideo()},playU=()=>{userPaused=false;ready&&player.playVideo()};
+// 화면이 꺼지거나 다른 앱으로 가서 브라우저가 멈추면 다시 재생 (사용자가 멈춘 경우는 제외)
+const keepAlive=()=>{if(!ready||userPaused||pos<0)return;const st=player.getPlayerState();if(st===2||st===-1||st===5)player.playVideo()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){setTimeout(keepAlive,400);setTimeout(keepAlive,1500)}});
+setInterval(()=>{if(document.hidden)keepAlive()},5000);
 window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{playerVars:{playsinline:1,rel:0},events:{
  onReady(){ready=true;if(pending){player.loadVideoById(pending);pending=null}},
  onStateChange(e){if(e.data===YT.PlayerState.ENDED)next();if(e.data===YT.PlayerState.PLAYING){fails=0;$('tog').textContent='⏸ 정지'}if(e.data===YT.PlayerState.PAUSED)$('tog').textContent='▶ 재생'},
  onError(){if(++fails<5){$('st').textContent='재생할 수 없는 영상 → 다음 곡';setTimeout(next,800)}}}})};
-if('mediaSession' in navigator){navigator.mediaSession.setActionHandler('nexttrack',next);navigator.mediaSession.setActionHandler('previoustrack',prev)}
+if('mediaSession' in navigator){const ms=navigator.mediaSession;ms.setActionHandler('nexttrack',next);ms.setActionHandler('previoustrack',prev);ms.setActionHandler('play',playU);ms.setActionHandler('pause',pauseU)}
 $('next').onclick=next;$('prev').onclick=prev;
-$('tog').onclick=()=>{if(!ready)return;if(pos<0)return setChart(key||'monthly',0,true);player.getPlayerState()===1?player.pauseVideo():player.playVideo()};
+$('tog').onclick=()=>{if(!ready)return;if(pos<0)return setChart(key||'monthly',0,true);player.getPlayerState()===1?pauseU():playU()};
 $('mon').onclick=()=>setChart('monthly',0,true);
 $('gen').onchange=e=>e.target.value&&setChart(e.target.value,0,true);
 $('art').onchange=e=>e.target.value&&setChart(e.target.value,0,true);
