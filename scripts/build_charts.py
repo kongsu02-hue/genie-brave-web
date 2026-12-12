@@ -19,9 +19,34 @@ KPOP_SUB = {"발라드": ("GN0100", "kpop/ballad"), "댄스": ("GN0200", "kpop/d
             "트로트": ("GN0700", "kpop/trot"), "포크/블루스": ("GN0800", "kpop/folk")}
 
 def get(url, ref=""):
-    time.sleep(1)
-    r = S.get(url, timeout=20, headers={"Referer": ref} if ref else None)
-    r.raise_for_status(); return r.text
+    for tryno in range(2):   # 연결 끊김은 한 번 더 시도
+        time.sleep(1 + 2 * tryno)
+        try:
+            r = S.get(url, timeout=20, headers={"Referer": ref} if ref else None)
+            r.raise_for_status(); return r.text
+        except requests.ConnectionError:
+            if tryno: raise
+
+def bugs_genre_paths():
+    """벅스 장르 메뉴에서 실제 링크를 읽어 '발라드' → 'kpop/ballad' 식으로 매핑 (코드가 바뀌어도 따라감)"""
+    out = {}
+    try:
+        soup = BeautifulSoup(get("https://music.bugs.co.kr/genre/chart/kpop/dance/total/day"), "html.parser")
+        for a in soup.select('a[href*="/genre/chart/kpop/"]'):
+            m = re.search(r"/genre/chart/(kpop/[\w]+)/", a.get("href", ""))
+            t = a.get_text(" ", strip=True)
+            if m and t and m.group(1) != "kpop/total": out.setdefault(t, m.group(1))
+        print("벅스 장르 메뉴:", out)
+    except Exception as e:
+        print("벅스 장르 메뉴 실패", e, file=sys.stderr)
+    return out
+
+def match_bugs(paths, name, default):
+    keys = {"발라드": ["발라드"], "댄스": ["댄스"], "랩/힙합": ["랩", "힙합"], "R&B/Soul": ["R&B", "알앤비"],
+            "인디": ["인디"], "록/메탈": ["록", "락"], "트로트": ["트로트", "성인가요"], "포크/블루스": ["포크"]}[name]
+    for t, path in paths.items():
+        if any(k.lower() in t.lower() for k in keys): return path
+    return default
 
 def clean(s): return re.sub(r"^(TITLE|19금)\s*", "", re.sub(r"\s+", " ", s or "").strip()).strip()
 
@@ -46,6 +71,7 @@ def first_ok(name, attempts, limit=100):
             songs = fn()
             if songs:
                 print(f"[{name}] {src} {len(songs)}곡"); return src, songs[:limit]
+            print(f"[{name}] {src} 비어 있음")
         except Exception as e:
             print(f"[{name}] {src} 실패: {e}", file=sys.stderr)
     return None, []
@@ -79,7 +105,9 @@ def main():
             ("지니", lambda: sum((genie(get(f"{G}chart/genre?ditc=D&ymd={ymd}&genrecode={gc}&pg={p}", G)) for p in (1, 2)), [])),
         ], 50)
         charts.append({"key": "genre:" + g, "label": g, "source": src, "songs": s})
+    bpaths = bugs_genre_paths()
     for g, (mc, bc) in KPOP_SUB.items():
+        bc = match_bugs(bpaths, g, bc)
         src, s = first_ok(g, [
             ("멜론", lambda: melon(get(f"https://www.melon.com/genre/song_list.htm?gnrCode={mc}", "https://www.melon.com/"))),
             ("벅스", lambda: bugs(get(f"https://music.bugs.co.kr/genre/chart/{bc}/total/day"))),
