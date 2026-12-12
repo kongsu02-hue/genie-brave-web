@@ -100,6 +100,12 @@ def main():
         ("벅스", lambda: bugs(get("https://music.bugs.co.kr/chart/track/week/total"))),
     ])
     charts.append({"key": "monthly", "label": f"월간 Top100 ({ym[:4]}.{ym[4:]})", "source": src, "songs": s})
+    # 가요만: 지니 가요 장르 월간 (안 되면 일간 가요)
+    src, s = first_ok("가요 월간", [
+        ("지니", lambda: sum((genie(get(f"{G}chart/genre?ditc=M&ymd={ym}01&genrecode=M0100&pg={p}", G)) for p in (1, 2)), [])),
+        ("지니", lambda: sum((genie(get(f"{G}chart/genre?ditc=D&ymd={ymd}&genrecode=M0100&pg={p}", G)) for p in (1, 2)), [])),
+    ])
+    charts.append({"key": "kpop", "label": f"가요 Top100 ({ym[:4]}.{ym[4:]})", "source": src, "songs": s})
     for g, gc in GENIE_GENRES.items():
         src, s = first_ok(g, [
             ("지니", lambda: sum((genie(get(f"{G}chart/genre?ditc=D&ymd={ymd}&genrecode={gc}&pg={p}", G)) for p in (1, 2)), [])),

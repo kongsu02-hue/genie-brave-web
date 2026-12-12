@@ -64,6 +64,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem('gp.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('gp.'+k,JSON.stringify(v))}catch(e){}}};
 let data={charts:[]},q=[],order=[],pos=-1,key='',player,ready=false,fails=0,pending=null,userPaused=false;
+const P=new URLSearchParams(location.search),KPOP=P.has('kpop')||P.has('app'),APP=window.Android;
 const src={"지니":"뮤직","멜론":"멜론","벅스":"벅스"};
 
 function setChart(k,start,autoplay){
@@ -74,7 +75,7 @@ function setChart(k,start,autoplay){
  key=k;store.set('key',k);
  order=q.map((_,i)=>i);if($('shuf').checked)for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
  $('st').textContent=label+' · '+q.length+'곡';
- $('mon').classList.toggle('on',k==='monthly');
+ $('mon').classList.toggle('on',k==='monthly'||k==='kpop');
  $('gen').value=k.startsWith('genre:')?k:'';$('art').value=k.startsWith('artist:')?k:'';
  pos=-1;render();
  if(autoplay&&q.length)play(Math.min(start||0,q.length-1));
@@ -97,6 +98,9 @@ function play(p){
  render();
 }
 const next=()=>play(pos+1),prev=()=>play(pos-1);
+// 안드로이드 앱 연동: 알림창 버튼 → appCmd, 곡 정보 → Android.onTrack
+window.appCmd=c=>{if(c==='next')next();else if(c==='prev')prev();else if(c==='play')(pos<0?setChart(key||'kpop',0,true):playU());else if(c==='pause')pauseU();else if(c==='toggle')$('tog').click()};
+const report=(playing)=>{try{if(APP&&pos>=0){const s=q[order[pos]];APP.onTrack(s.title,s.artist,!!playing)}}catch(e){}};
 const pauseU=()=>{userPaused=true;ready&&player.pauseVideo()},playU=()=>{userPaused=false;ready&&player.playVideo()};
 // 화면이 꺼지거나 다른 앱으로 가서 브라우저가 멈추면 다시 재생 (사용자가 멈춘 경우는 제외)
 const keepAlive=()=>{if(!ready||userPaused||pos<0)return;const st=player.getPlayerState();if(st===2||st===-1||st===5)player.playVideo()};
@@ -120,15 +124,16 @@ document.addEventListener('click',startSilent,{capture:true});
 document.addEventListener('touchend',startSilent,{capture:true});
 window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',playerVars:{playsinline:1,rel:0},events:{
  onReady(){ready=true;if(pending){player.loadVideoById(pending);pending=null}},
- onStateChange(e){if(e.data===YT.PlayerState.ENDED)next();if(e.data===YT.PlayerState.PLAYING){fails=0;$('tog').textContent='⏸ 정지'}if(e.data===YT.PlayerState.PAUSED)$('tog').textContent='▶ 재생'},
+ onStateChange(e){if(e.data===YT.PlayerState.ENDED)next();if(e.data===YT.PlayerState.PLAYING){fails=0;$('tog').textContent='⏸ 정지';report(true)}if(e.data===YT.PlayerState.PAUSED){$('tog').textContent='▶ 재생';report(false)}},
  onError(){if(++fails<5){$('st').textContent='재생할 수 없는 영상 → 다음 곡';setTimeout(next,800)}}}})};
 if('mediaSession' in navigator){const ms=navigator.mediaSession;ms.setActionHandler('nexttrack',next);ms.setActionHandler('previoustrack',prev);ms.setActionHandler('play',playU);ms.setActionHandler('pause',pauseU)}
 $('next').onclick=next;$('prev').onclick=prev;
 $('tog').onclick=()=>{if(!ready)return;if(pos<0)return setChart(key||'monthly',0,true);player.getPlayerState()===1?pauseU():playU()};
-$('mon').onclick=()=>setChart('monthly',0,true);
+$('mon').onclick=()=>setChart(KPOP&&data.charts.some(c=>c.key==='kpop'&&c.songs.length)?'kpop':'monthly',0,true);
 $('gen').onchange=e=>e.target.value&&setChart(e.target.value,0,true);
 $('art').onchange=e=>e.target.value&&setChart(e.target.value,0,true);
 $('find').onkeydown=e=>{if(e.key==='Enter'&&e.target.value.trim())setChart('find:'+e.target.value.trim(),0,true)};
+if(APP){$('ytgo').style.display='none';document.querySelectorAll('.st b').forEach(b=>b.closest('.st').style.display='none')}
 $('ytgo').onclick=()=>{if(ready&&pos>=0)pauseU()};
 $('list').onclick=e=>{const li=e.target.closest('li');if(li)play(order.indexOf(+li.dataset.i))};
 $('auto').checked=store.get('auto',true);$('auto').onchange=e=>store.set('auto',e.target.checked);
@@ -136,11 +141,13 @@ $('shuf').checked=store.get('shuf',false);$('shuf').onchange=e=>{store.set('shuf
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='n'||e.key==='ArrowRight')next();if(e.key==='p'||e.key==='ArrowLeft')prev()});
 fetch('charts.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
  data=d;$('upd').textContent='차트 업데이트: '+d.updated+' (매일 오전 6시)';
- const g=d.charts.filter(c=>c.key.startsWith('genre:')&&c.songs.length),a=d.charts.filter(c=>c.key.startsWith('artist:')&&c.songs.length);
+ const g=d.charts.filter(c=>c.key.startsWith('genre:')&&c.songs.length&&(!KPOP||c.key.startsWith('genre:가요'))),a=d.charts.filter(c=>c.key.startsWith('artist:')&&c.songs.length);
  $('gen').innerHTML+=g.map(c=>`<option value="${esc(c.key)}">${esc(c.label)}</option>`).join('');
  $('art').innerHTML+=a.map(c=>`<option value="${esc(c.key)}">${esc(c.label)}</option>`).join('');
- const k=store.get('key','monthly');
- setChart(data.charts.some(c=>c.key===k)||k.startsWith('find:')?k:'monthly',store.get('pos',0),$('auto').checked);
+ const def=KPOP&&d.charts.some(c=>c.key==='kpop'&&c.songs.length)?'kpop':'monthly';
+ if(KPOP){$('mon').textContent='가요 Top100';document.querySelector('h1').textContent='뮤직 · 가요';}
+ const k=store.get('key',def);
+ setChart((data.charts.some(c=>c.key===k)&&(!KPOP||k!=='monthly'))||k.startsWith('find:')?k:def,store.get('pos',0),$('auto').checked);
 }).catch(e=>{$('upd').textContent='차트 파일을 못 읽었어요: '+e.message});
 }</script>
 </body></html>
