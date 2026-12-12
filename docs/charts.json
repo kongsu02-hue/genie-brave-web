@@ -1,5 +1,6 @@
 {
-"updated": "2026-12-12 12:35",
+"v": 2,
+"updated": "2026-12-12 12:46",
 "charts": [
 {
 "key": "monthly",
@@ -509,8 +510,8 @@
 ]
 },
 {
-"key": "genre:발라드",
-"label": "발라드",
+"key": "genre:가요",
+"label": "가요",
 "source": "지니",
 "songs": [
 {
@@ -766,8 +767,8 @@
 ]
 },
 {
-"key": "genre:댄스",
-"label": "댄스",
+"key": "genre:팝",
+"label": "팝",
 "source": "지니",
 "songs": [
 {
@@ -1023,8 +1024,8 @@
 ]
 },
 {
-"key": "genre:랩/힙합",
-"label": "랩/힙합",
+"key": "genre:OST",
+"label": "OST",
 "source": "지니",
 "songs": [
 {
@@ -1280,8 +1281,8 @@
 ]
 },
 {
-"key": "genre:R&B/Soul",
-"label": "R&B/Soul",
+"key": "genre:J-POP",
+"label": "J-POP",
 "source": "지니",
 "songs": [
 {
@@ -1532,8 +1533,8 @@
 ]
 },
 {
-"key": "genre:인디",
-"label": "인디",
+"key": "genre:재즈",
+"label": "재즈",
 "source": "지니",
 "songs": [
 {
@@ -1789,8 +1790,8 @@
 ]
 },
 {
-"key": "genre:록/메탈",
-"label": "록/메탈",
+"key": "genre:클래식",
+"label": "클래식",
 "source": "지니",
 "songs": [
 {
@@ -2046,8 +2047,8 @@
 ]
 },
 {
-"key": "genre:트로트",
-"label": "트로트",
+"key": "genre:뉴에이지",
+"label": "뉴에이지",
 "source": "지니",
 "songs": [
 {
@@ -2303,8 +2304,8 @@
 ]
 },
 {
-"key": "genre:포크/블루스",
-"label": "포크/블루스",
+"key": "genre:CCM",
+"label": "CCM",
 "source": "지니",
 "songs": [
 {
@@ -2556,6 +2557,1309 @@
 "title": "날 향한 계획",
 "artist": "마커스",
 "id": "yotfz6mIABc"
+}
+]
+},
+{
+"key": "genre:가요-발라드",
+"label": "가요 · 발라드",
+"source": "벅스",
+"songs": [
+{
+"title": "외사랑 (feat. 최유리)",
+"artist": "진영 (GOT7)",
+"id": "v8mCh6TZfEU"
+},
+{
+"title": "미장센",
+"artist": "에픽하이 (EPIK HIGH) 에픽하이 (EPIK HIGH)",
+"id": "pTziJ4RaYnk"
+},
+{
+"title": "만찬가",
+"artist": "태연 (TAEYEON)",
+"id": "QfU0m2N-I-Q"
+},
+{
+"title": "Good Goodbye",
+"artist": "화사 (HWASA)",
+"id": "Qe8fa4b5xNU"
+},
+{
+"title": "내게 사랑이 뭐냐고 물어본다면",
+"artist": "로이킴",
+"id": "OPiqXf9gwFc"
+},
+{
+"title": "Popcorn",
+"artist": "도경수(D.O.)",
+"id": "fw77hyiICu8"
+},
+{
+"title": "기쁨, 슬픔, 아름다운 마음",
+"artist": "AKMU(악뮤)",
+"id": "SNn_H_Q2moo"
+},
+{
+"title": "봄 내음보다 너를",
+"artist": "김나영",
+"id": "w2SuylgZdvY"
+},
+{
+"title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+"artist": "AKMU(악뮤)",
+"id": "mZz9uYdj_v4"
+},
+{
+"title": "모든 날, 모든 순간 (Every day, Every Moment)",
+"artist": "폴킴(Paul Kim)",
+"id": "nq0BYGyH2Do"
+},
+{
+"title": "첫 눈",
+"artist": "EXO",
+"id": "mHe3amVvtVo"
+},
+{
+"title": "타임캡슐",
+"artist": "다비치",
+"id": "qE35JN1ogeI"
+},
+{
+"title": "천상연",
+"artist": "이창섭",
+"id": "fQ84rvbfa08"
+},
+{
+"title": "모르시나요(PROD.로코베리)",
+"artist": "조째즈",
+"id": "tfmwbxBKPh0"
+},
+{
+"title": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
+"artist": "너드커넥션(Nerd Connection)",
+"id": "iFtDTa99HKI"
+},
+{
+"title": "그대 작은 나의 세상이 되어",
+"artist": "카더가든",
+"id": "ZurHW2kBqrw"
+},
+{
+"title": "나는 반딧불",
+"artist": "황가람",
+"id": "MezvFK_r-MI"
+},
+{
+"title": "사랑은 봄비처럼... 이별은 겨울비처럼",
+"artist": "임현정",
+"id": "oHReHugZd6Y"
+},
+{
+"title": "달리 표현할 수 없어요",
+"artist": "로이킴",
+"id": "mR-kkHE0-tU"
+},
+{
+"title": "널",
+"artist": "이소라",
+"id": "ADPX3xuYE28"
+},
+{
+"title": "너의 모든 순간",
+"artist": "성시경",
+"id": "1qzbXDsUd2E"
+},
+{
+"title": "훨훨",
+"artist": "정승환",
+"id": "kQNDncWqq3M"
+},
+{
+"title": "눈이 오잖아(Feat.헤이즈)",
+"artist": "이무진",
+"id": "-axanJNPbqg"
+},
+{
+"title": "어른",
+"artist": "Sondia",
+"id": "iqe220lkJzc"
+},
+{
+"title": "지금 이 순간 내 곁에 머물러줘",
+"artist": "서도아[Do-A]",
+"id": "nbtRDU00cv8"
+},
+{
+"title": "희재",
+"artist": "성시경",
+"id": "3_nnLq4D3tc"
+},
+{
+"title": "여름아 부탁해",
+"artist": "볼빨간사춘기",
+"id": "93c8W1EDgWo"
+},
+{
+"title": "눈사람",
+"artist": "정승환",
+"id": "7V8JI93Lov4"
+},
+{
+"title": "그 사람 너라서",
+"artist": "서도아[Do-A]",
+"id": "wRjzvxI1PEw"
+},
+{
+"title": "파스텔",
+"artist": "이무진",
+"id": "mYrC-EeiNPg"
+},
+{
+"title": "Love wins all",
+"artist": "아이유(IU)",
+"id": "JleoAppaxi0"
+},
+{
+"title": "사랑.. 슬프고도 우습다",
+"artist": "도아지환",
+"id": "MDeCknZpLCo"
+},
+{
+"title": "사랑은 늘 도망가",
+"artist": "임영웅",
+"id": "LKQ-18LoFQk"
+},
+{
+"title": "사계 (Four Seasons)",
+"artist": "태연 (TAEYEON)",
+"id": "_LvHIVItJHM"
+},
+{
+"title": "거리에서",
+"artist": "성시경",
+"id": "8WYz-UEcLks"
+},
+{
+"title": "Darling",
+"artist": "도경수(D.O.)",
+"id": "KSeciQOgsWM"
+},
+{
+"title": "마치 오늘처럼",
+"artist": "정승환",
+"id": "0y9k15wI2zI"
+},
+{
+"title": "헤어지자 말해요",
+"artist": "박재정",
+"id": "X4MPgFpeQ-0"
+},
+{
+"title": "Hear Me Out",
+"artist": "태연 (TAEYEON)",
+"id": "HNPReoxw8MQ"
+},
+{
+"title": "계절의 끝",
+"artist": "박재정",
+"id": "MR0KHW5dapQ"
+},
+{
+"title": "Flower",
+"artist": "오반(OVAN)",
+"id": "mCXvMohcfP8"
+},
+{
+"title": "밤편지",
+"artist": "아이유(IU)",
+"id": "EjMTw4xLcBI"
+},
+{
+"title": "흰눈(2027)",
+"artist": "순순희(기태) 순순희(기태)",
+"id": "afZgcZ3XDxY"
+},
+{
+"title": "다시 사랑한다 말할까",
+"artist": "김동률",
+"id": "r9-Lcjay-L0"
+},
+{
+"title": "네가 있어 하루를 살아",
+"artist": "케이지환",
+"id": "crjw1vh29Nc"
+},
+{
+"title": "인사",
+"artist": "범진",
+"id": "bbqr6NkJ88A"
+},
+{
+"title": "다정히 내 이름을 부르면",
+"artist": "경서예지 경서예지",
+"id": "etugD1bQkoA"
+},
+{
+"title": "가까운 듯 먼 그대여",
+"artist": "카더가든",
+"id": "CAxPgfOqtr8"
+},
+{
+"title": "눈의 꽃",
+"artist": "박효신",
+"id": "isUdfdszLXs"
+},
+{
+"title": "우리 다시 걷자",
+"artist": "서도아[Do-A]",
+"id": "xauOxtkCJ2M"
+}
+]
+},
+{
+"key": "genre:가요-댄스",
+"label": "가요 · 댄스",
+"source": "벅스",
+"songs": [
+{
+"title": "연애의 조건 (Love Options)",
+"artist": "베스티(BESTie)",
+"id": "NPqtL1dtrlA"
+},
+{
+"title": "체포하겠어",
+"artist": "아일릿(ILLIT)",
+"id": "V2V9-9VhYJo"
+},
+{
+"title": "NEON",
+"artist": "A2O A2O",
+"id": "D968qfUZMUE"
+},
+{
+"title": "With",
+"artist": "RESCENE (리센느)",
+"id": "GnKDPfTd9UY"
+},
+{
+"title": "BAD",
+"artist": "ATEEZ(에이티즈)",
+"id": "-q_S27LbNKU"
+},
+{
+"title": "LOVE ATTACK",
+"artist": "RESCENE (리센느)",
+"id": "9XttLI0oH0I"
+},
+{
+"title": "퇴사할게여 (Narr. 기안84)",
+"artist": "소연 (SOYEON)",
+"id": "7mDDM0eBWR0"
+},
+{
+"title": "Looks Can Kill",
+"artist": "IVE (아이브)",
+"id": "vL4y-ZuKzZs"
+},
+{
+"title": "갑자기",
+"artist": "아이오아이(I.O.I)",
+"id": "Jxgbfc89hNI"
+},
+{
+"title": "백화요란 (Inside Out)",
+"artist": "RESCENE (리센느)",
+"id": "re8HXvsK3xM"
+},
+{
+"title": "REDRED",
+"artist": "CORTIS (코르티스)",
+"id": "llsR2eTdlI4"
+},
+{
+"title": "Drowning",
+"artist": "WOODZ",
+"id": "NbKH4iZqq1Y"
+},
+{
+"title": "It′s Me",
+"artist": "아일릿(ILLIT)",
+"id": "bMhDJ0S0OBA"
+},
+{
+"title": "Heavy Serenade",
+"artist": "NMIXX",
+"id": "LXKrsfAmY1A"
+},
+{
+"title": "Drip",
+"artist": "ATEEZ(에이티즈)",
+"id": "iqQWCYMlMw0"
+},
+{
+"title": "Deja Vu",
+"artist": "RESCENE (리센느)",
+"id": "ZbO9PBdFRdc"
+},
+{
+"title": "CRASH",
+"artist": "ALLDAY PROJECT",
+"id": "vDnFge9Plnc"
+},
+{
+"title": "Pretty Girl",
+"artist": "RESCENE (리센느)",
+"id": "qZlu2j2SiBA"
+},
+{
+"title": "RUDE!",
+"artist": "Hearts2Hearts (하츠투하츠)",
+"id": "F7sGJVUrkjQ"
+},
+{
+"title": "캐치 캐치",
+"artist": "YENA (최예나)",
+"id": "NOiyDlWl534"
+},
+{
+"title": "사쿠란보",
+"artist": "YENA (최예나)",
+"id": "S5dTQf2y3iA"
+},
+{
+"title": "멸종위기사랑",
+"artist": "이찬혁",
+"id": "sCB623wFPcM"
+},
+{
+"title": "404 (New Era)",
+"artist": "KiiiKiii (키키)",
+"id": "heTF-dZguOk"
+},
+{
+"title": "Blue Valentine",
+"artist": "NMIXX",
+"id": "EmeW6li6bbo"
+},
+{
+"title": "Whiplash",
+"artist": "aespa",
+"id": "jWQx2f-CErU"
+},
+{
+"title": "너에게 닿기를",
+"artist": "10CM",
+"id": "qRdFd34gnOY"
+},
+{
+"title": "BANG BANG",
+"artist": "IVE (아이브)",
+"id": "1LpU_nXky40"
+},
+{
+"title": "한 페이지가 될 수 있게",
+"artist": "DAY6 (데이식스)",
+"id": "vnS_jn2uibs"
+},
+{
+"title": "Ditto",
+"artist": "NewJeans",
+"id": "Km71Rr9K-Bw"
+},
+{
+"title": "뛰어(JUMP)",
+"artist": "BLACKPINK",
+"id": "CgCVZdcKcqY"
+},
+{
+"title": "Guitarist",
+"artist": "도경수(D.O.)",
+"id": "puyMUt1Nhh0"
+},
+{
+"title": "like JENNIE",
+"artist": "제니 (JENNIE)",
+"id": "XD00TJ-6WSw"
+},
+{
+"title": "청춘만화",
+"artist": "이무진",
+"id": "_xFQKWlYv3k"
+},
+{
+"title": "Skibidi",
+"artist": "소녀시대-효리수 (Girls' Generation-HRS)",
+"id": "oAwzFFEYm38"
+},
+{
+"title": "Angel Bite",
+"artist": "투모로우바이투게더",
+"id": "M9G4guYg-i8"
+},
+{
+"title": "Pop Off Pop Off",
+"artist": "KiiiKiii (키키)",
+"id": "bpYdX73przc"
+},
+{
+"title": "사랑은 봄비처럼... 이별은 겨울비처럼",
+"artist": "임현정",
+"id": "oHReHugZd6Y"
+},
+{
+"title": "에피소드",
+"artist": "이무진",
+"id": "MjXeOAouF3w"
+},
+{
+"title": "Hype Boy",
+"artist": "NewJeans",
+"id": "11cta61wi0g"
+},
+{
+"title": "I AM",
+"artist": "IVE (아이브)",
+"id": "6ZUIwj3FgUY"
+},
+{
+"title": "이 별로부터",
+"artist": "아이유(IU)",
+"id": "nP1xjFX86Po"
+},
+{
+"title": "첫 만남은 계획대로 되지 않아",
+"artist": "TWS (투어스)",
+"id": "hVAc1Vf2ITU"
+},
+{
+"title": "Pinball",
+"artist": "RESCENE (리센느)",
+"id": "B8JJ8RNM-60"
+},
+{
+"title": "NOT CUTE ANYMORE",
+"artist": "아일릿(ILLIT)",
+"id": "x_RYZsOfpKY"
+},
+{
+"title": "Runaway",
+"artist": "RESCENE (리센느)",
+"id": "rsZwrTNklos"
+},
+{
+"title": "소나기",
+"artist": "이클립스 (ECLIPSE)",
+"id": "MQMzMgqcuKk"
+},
+{
+"title": "APT.",
+"artist": "로제(ROSÉ) 로제(ROSÉ)",
+"id": "ekr2nIex040"
+},
+{
+"title": "사랑인가 봐",
+"artist": "멜로망스(MeloMance)",
+"id": "McidaTgrQB0"
+},
+{
+"title": "Supernova",
+"artist": "aespa",
+"id": "phuiiNCxRMg"
+},
+{
+"title": "Magnetic",
+"artist": "아일릿(ILLIT)",
+"id": "Vk5-c_v4gMU"
+}
+]
+},
+{
+"key": "genre:가요-랩/힙합",
+"label": "가요 · 랩/힙합",
+"source": null,
+"songs": []
+},
+{
+"key": "genre:가요-R&B/Soul",
+"label": "가요 · R&B/Soul",
+"source": null,
+"songs": []
+},
+{
+"key": "genre:가요-인디",
+"label": "가요 · 인디",
+"source": "벅스",
+"songs": [
+{
+"title": "꿈꾸던 어른이 되었나요?",
+"artist": "머무르",
+"id": "GxChUrrY4bc"
+},
+{
+"title": "생각을 멈추다 보면",
+"artist": "최유리",
+"id": "to3sjq-CAvA"
+},
+{
+"title": "사랑하게 될 거야",
+"artist": "한로로",
+"id": "29NRb43JGNE"
+},
+{
+"title": "0+0",
+"artist": "한로로",
+"id": "AXx3pu6YQmQ"
+},
+{
+"title": "주저하는 연인들을 위해",
+"artist": "잔나비",
+"id": "5g4KsIizYhQ"
+},
+{
+"title": "입춘",
+"artist": "한로로",
+"id": "xgcGX66AU38"
+},
+{
+"title": "나는 반딧불",
+"artist": "황가람",
+"id": "MezvFK_r-MI"
+},
+{
+"title": "마음의 숲",
+"artist": "조선힙합",
+"id": "XPUOHpkRAxg"
+},
+{
+"title": "숲",
+"artist": "최유리",
+"id": "COcuU8LKawk"
+},
+{
+"title": "지금 이 순간 내 곁에 머물러줘",
+"artist": "서도아[Do-A]",
+"id": "nbtRDU00cv8"
+},
+{
+"title": "여름아 부탁해",
+"artist": "볼빨간사춘기",
+"id": "93c8W1EDgWo"
+},
+{
+"title": "그 사람 너라서",
+"artist": "서도아[Do-A]",
+"id": "wRjzvxI1PEw"
+},
+{
+"title": "사랑.. 슬프고도 우습다",
+"artist": "도아지환",
+"id": "MDeCknZpLCo"
+},
+{
+"title": "시작의 아이 ❍",
+"artist": "박다혜 박다혜",
+"id": "zMWaQ-D0g3o"
+},
+{
+"title": "Flower",
+"artist": "오반(OVAN)",
+"id": "mCXvMohcfP8"
+},
+{
+"title": "흰눈(2027)",
+"artist": "순순희(기태) 순순희(기태)",
+"id": "afZgcZ3XDxY"
+},
+{
+"title": "영원은 그렇듯",
+"artist": "리도어 (Redoor)",
+"id": "JNy_pVfs6yQ"
+},
+{
+"title": "인사",
+"artist": "범진",
+"id": "bbqr6NkJ88A"
+},
+{
+"title": "우리 다시 걷자",
+"artist": "서도아[Do-A]",
+"id": "xauOxtkCJ2M"
+},
+{
+"title": "비의 랩소디",
+"artist": "임재현",
+"id": "OL2f3vzgE7M"
+},
+{
+"title": "어른인 척 하는 중",
+"artist": "머무르",
+"id": "DUMUAz96l3w"
+},
+{
+"title": "좋은 밤 좋은 꿈",
+"artist": "너드커넥션(Nerd Connection)",
+"id": "mTonMiKVZRw"
+},
+{
+"title": "Ma Father",
+"artist": "Sung Yeun & Cuzco",
+"id": "OZ-qBsWPeZA"
+},
+{
+"title": "사랑할 수밖에",
+"artist": "볼빨간사춘기",
+"id": "fIgio5uYCaY"
+},
+{
+"title": "시작의 아이",
+"artist": "마크툽(MAKTUB)",
+"id": "3XDf5Ke2Zj8"
+},
+{
+"title": "Way Back Home",
+"artist": "숀 (SHAUN)",
+"id": "lbuqH3GdoGY"
+},
+{
+"title": "흔들리는 꽃들 속에서 네 샴푸향이 느껴진거야",
+"artist": "장범준",
+"id": "qKXMZPH6k18"
+},
+{
+"title": "Ling Ling",
+"artist": "검정치마",
+"id": "wF4m652p_G4"
+},
+{
+"title": "떠나가요, 떠나지마요 : 시대를 초월한 마음",
+"artist": "순순희(기태) 순순희(기태)",
+"id": "aYP1jFT6r58"
+},
+{
+"title": "기다린 만큼, 더",
+"artist": "검정치마",
+"id": "uG2se-8-BzE"
+},
+{
+"title": "잘 지내자, 우리",
+"artist": "최유리",
+"id": "l7OLviBFHGo"
+},
+{
+"title": "그라데이션",
+"artist": "10CM",
+"id": "AIDnxCB5wBw"
+},
+{
+"title": "STOP",
+"artist": "우정하",
+"id": "hBO5ggXvfvo"
+},
+{
+"title": "MY FRIEND",
+"artist": "우정하",
+"id": "Am7PO8hMbY0"
+},
+{
+"title": "Pain",
+"artist": "우정하",
+"id": "6sau_UNiPkc"
+},
+{
+"title": "한시 오분 (1:05)",
+"artist": "검정치마",
+"id": "-_r_Y5nuHlo"
+},
+{
+"title": "여행",
+"artist": "볼빨간사춘기",
+"id": "xRbPAVnqtcs"
+},
+{
+"title": "THIRST",
+"artist": "우정하",
+"id": "32efGc8HbLc"
+},
+{
+"title": "미치게 그리워서",
+"artist": "황가람",
+"id": "EZq-SAnSizw"
+},
+{
+"title": "Drop It",
+"artist": "우정하",
+"id": "AP6p2kpsy2s"
+},
+{
+"title": "다른 사람 옆에 너",
+"artist": "장혜진",
+"id": "NcRU_adVJps"
+},
+{
+"title": "정이라고 하자 (Feat. 10CM)",
+"artist": "BIG Naughty (서동현)",
+"id": "iZEXqZoIK_Q"
+},
+{
+"title": "오늘도 빛나는 너에게 (To You My Light) (Feat.이라온)",
+"artist": "마크툽(MAKTUB)",
+"id": "dmSUBdk4SY4"
+},
+{
+"title": "뜨거운 여름밤은 가고 남은 건 볼품없지만",
+"artist": "잔나비",
+"id": "J7klzJ9auE0"
+},
+{
+"title": "COMMENT",
+"artist": "우정하",
+"id": "bu3eIEv59yA"
+},
+{
+"title": "선물",
+"artist": "멜로망스(MeloMance)",
+"id": "wTCU8wOFq5E"
+},
+{
+"title": "DECOY",
+"artist": "우정하",
+"id": "oIgcYOHMqxk"
+},
+{
+"title": "우리 영원 할 수 없대도",
+"artist": "머무르",
+"id": "dhLh7xfBjco"
+},
+{
+"title": "You!",
+"artist": "이하얀",
+"id": "ONGcQuH_3oM"
+},
+{
+"title": "사랑하긴 했었나요 스쳐가는 인연이었나요 짧지않은 우리 함께했던 시간들이 자꾸 내 마음을 가둬두네",
+"artist": "잔나비",
+"id": "TwF8O4-rEZQ"
+}
+]
+},
+{
+"key": "genre:가요-록/메탈",
+"label": "가요 · 록/메탈",
+"source": "벅스",
+"songs": [
+{
+"title": "꿈꾸던 어른이 되었나요?",
+"artist": "머무르",
+"id": "GxChUrrY4bc"
+},
+{
+"title": "사랑하게 될 거야",
+"artist": "한로로",
+"id": "29NRb43JGNE"
+},
+{
+"title": "기쁨, 슬픔, 아름다운 마음",
+"artist": "AKMU(악뮤)",
+"id": "SNn_H_Q2moo"
+},
+{
+"title": "0+0",
+"artist": "한로로",
+"id": "AXx3pu6YQmQ"
+},
+{
+"title": "toxic till the end",
+"artist": "로제(ROSÉ)",
+"id": "saofySnR4z4"
+},
+{
+"title": "소문의 낙원",
+"artist": "AKMU(악뮤)",
+"id": "D54StAZFUrc"
+},
+{
+"title": "주저하는 연인들을 위해",
+"artist": "잔나비",
+"id": "5g4KsIizYhQ"
+},
+{
+"title": "입춘",
+"artist": "한로로",
+"id": "xgcGX66AU38"
+},
+{
+"title": "HAPPY",
+"artist": "DAY6 (데이식스)",
+"id": "VXp2dCXYrvQ"
+},
+{
+"title": "Welcome to the Show",
+"artist": "DAY6 (데이식스)",
+"id": "x-arcVftjqs"
+},
+{
+"title": "APT.",
+"artist": "로제(ROSÉ) 로제(ROSÉ)",
+"id": "ekr2nIex040"
+},
+{
+"title": "손님",
+"artist": "AKMU(악뮤)",
+"id": "UiUPgx8MmG0"
+},
+{
+"title": "파스텔",
+"artist": "이무진",
+"id": "mYrC-EeiNPg"
+},
+{
+"title": "너밖에 안 보여(feat. 서도아)",
+"artist": "Velvet Arcade",
+"id": "8kQQ-dSXprw"
+},
+{
+"title": "영원은 그렇듯",
+"artist": "리도어 (Redoor)",
+"id": "JNy_pVfs6yQ"
+},
+{
+"title": "Call My Name",
+"artist": "솔진 (soul_Jin)",
+"id": "CBM643WSIRA"
+},
+{
+"title": "어른인 척 하는 중",
+"artist": "머무르",
+"id": "DUMUAz96l3w"
+},
+{
+"title": "좋은 밤 좋은 꿈",
+"artist": "너드커넥션(Nerd Connection)",
+"id": "mTonMiKVZRw"
+},
+{
+"title": "기억을 걷는 시간",
+"artist": "넬(NELL)",
+"id": "0bTCIbyvBBc"
+},
+{
+"title": "크게 울어라",
+"artist": "로이킴",
+"id": "TNyocf-RjTk"
+},
+{
+"title": "Ling Ling",
+"artist": "검정치마",
+"id": "wF4m652p_G4"
+},
+{
+"title": "Lovin′ the Christmas",
+"artist": "DAY6 (데이식스)",
+"id": "wiEvZ8HNQRE"
+},
+{
+"title": "잘 지내자, 우리",
+"artist": "최유리",
+"id": "l7OLviBFHGo"
+},
+{
+"title": "Never Ending Story",
+"artist": "부활",
+"id": "VWqcR2cSBnk"
+},
+{
+"title": "한시 오분 (1:05)",
+"artist": "검정치마",
+"id": "-_r_Y5nuHlo"
+},
+{
+"title": "Maybe Tomorrow",
+"artist": "DAY6 (데이식스)",
+"id": "1ssp_qfLWc4"
+},
+{
+"title": "밤무대",
+"artist": "이무진",
+"id": "XpjneS59vQU"
+},
+{
+"title": "TOMBOY",
+"artist": "혁오 (HYUKOH)",
+"id": "pC6tPEaAiYU"
+},
+{
+"title": "녹아내려요",
+"artist": "DAY6 (데이식스)",
+"id": "tsqEMrI5ZMo"
+},
+{
+"title": "뜨거운 여름밤은 가고 남은 건 볼품없지만",
+"artist": "잔나비",
+"id": "J7klzJ9auE0"
+},
+{
+"title": "스물다섯, 스물하나",
+"artist": "자우림(Jaurim)",
+"id": "XVLF2e8lCHo"
+},
+{
+"title": "우리 영원 할 수 없대도",
+"artist": "머무르",
+"id": "dhLh7xfBjco"
+},
+{
+"title": "시간을 달리네",
+"artist": "한로로",
+"id": "yVvZzXWwIBU"
+},
+{
+"title": "Shut The Door",
+"artist": "Young K (DAY6)",
+"id": "W9SBhNLTDVw"
+},
+{
+"title": "INSIDE OUT",
+"artist": "DAY6 (데이식스)",
+"id": "-N-pmPKS-bE"
+},
+{
+"title": "다들 이렇게 사는걸까",
+"artist": "머무르",
+"id": "70wRHFS3MtM"
+},
+{
+"title": "봄 색깔",
+"artist": "AKMU(악뮤)",
+"id": "EiHLut1GrvM"
+},
+{
+"title": "Ice Cream",
+"artist": "연준",
+"id": "ihvuwqlGHXs"
+},
+{
+"title": "벌레를 내고",
+"artist": "AKMU(악뮤)",
+"id": "q8mtu2dAH1o"
+},
+{
+"title": "꿈의 버스",
+"artist": "DAY6 (데이식스)",
+"id": "kAhJQsT2Xsk"
+},
+{
+"title": "비와 당신",
+"artist": "이무진",
+"id": "u7YpTIoBU74"
+},
+{
+"title": "new trick",
+"artist": "로제(ROSÉ)",
+"id": "wjHsyPPL-Os"
+},
+{
+"title": "겁쟁이",
+"artist": "버즈",
+"id": "G7eLG4Tnc9c"
+},
+{
+"title": "Antifreeze",
+"artist": "검정치마",
+"id": "S6m4nYIO0Mw"
+},
+{
+"title": "to the light",
+"artist": "JIMA(지마)",
+"id": "C5xAAPz0aWg"
+},
+{
+"title": "비밀 아지트",
+"artist": "KAINI(카이니)",
+"id": "7WpUWgc6D34"
+},
+{
+"title": "나에게로 떠나는 여행",
+"artist": "버즈",
+"id": "iYvYpvG0FFA"
+},
+{
+"title": "See you again",
+"artist": "Hari Heaven",
+"id": "vTnWFT3DvVA"
+},
+{
+"title": "EVERYTHING",
+"artist": "검정치마",
+"id": "K4giYflGxAY"
+},
+{
+"title": "고백",
+"artist": "델리 스파이스(Deli Spice)",
+"id": "F0aPN-ZiZlA"
+}
+]
+},
+{
+"key": "genre:가요-트로트",
+"label": "가요 · 트로트",
+"source": null,
+"songs": []
+},
+{
+"key": "genre:가요-포크/블루스",
+"label": "가요 · 포크/블루스",
+"source": "벅스",
+"songs": [
+{
+"title": "생각을 멈추다 보면",
+"artist": "최유리",
+"id": "to3sjq-CAvA"
+},
+{
+"title": "봄 내음보다 너를",
+"artist": "김나영",
+"id": "w2SuylgZdvY"
+},
+{
+"title": "숲",
+"artist": "최유리",
+"id": "COcuU8LKawk"
+},
+{
+"title": "오랜 날 오랜 밤",
+"artist": "AKMU(악뮤)",
+"id": "wEQpfil0IYA"
+},
+{
+"title": "그라데이션",
+"artist": "10CM",
+"id": "AIDnxCB5wBw"
+},
+{
+"title": "밤, 바다",
+"artist": "최유리",
+"id": "rKUmYKHu-FI"
+},
+{
+"title": "밤무대",
+"artist": "이무진",
+"id": "XpjneS59vQU"
+},
+{
+"title": "후라이의 꿈",
+"artist": "AKMU(악뮤)",
+"id": "3kGAlp_PNUg"
+},
+{
+"title": "Orange Girl",
+"artist": "Voory",
+"id": "jqUJf49IgUQ"
+},
+{
+"title": "remote",
+"artist": "YuYu",
+"id": "3XDwRrYk3Pg"
+},
+{
+"title": "비밀 처방전",
+"artist": "Lidaon",
+"id": "J_Q_haDlb1s"
+},
+{
+"title": "HORIZON",
+"artist": "보리(Bori)",
+"id": "sgnef_TMp08"
+},
+{
+"title": "달빛도둑",
+"artist": "RINNS",
+"id": "_eP36sUvLv0"
+},
+{
+"title": "파전",
+"artist": "유연",
+"id": "KGLG4EQApvU"
+},
+{
+"title": "영화보다",
+"artist": "habbin",
+"id": "T8-KWsNqrBE"
+},
+{
+"title": "첫사랑",
+"artist": "백아(Baek A)",
+"id": "54vt4Nalaa8"
+},
+{
+"title": "각자",
+"artist": "monday",
+"id": "_xkrzB7dljQ"
+},
+{
+"title": "물보다",
+"artist": "혜주",
+"id": "1r0kUCeOCDs"
+},
+{
+"title": "헤어져도",
+"artist": "monday",
+"id": "XLZpfRWMXtM"
+},
+{
+"title": "파도는 조용히",
+"artist": "Clala Choi",
+"id": "zDD6c-r0joQ"
+},
+{
+"title": "너를 떠나",
+"artist": "혜주",
+"id": "ZmUiOCxGyYo"
+},
+{
+"title": "IF YOU",
+"artist": "BIGBANG (빅뱅)",
+"id": "rdCqex1k5Lo"
+},
+{
+"title": "Dream And Fly",
+"artist": "Mogle Lee",
+"id": "VDw4XRjtMx4"
+},
+{
+"title": "무드등",
+"artist": "monday",
+"id": "Ctke8sLb7hY"
+},
+{
+"title": "오래된 노래",
+"artist": "허각 허각",
+"id": "JzIT15DkZyI"
+},
+{
+"title": "스토커",
+"artist": "10CM",
+"id": "mRIGDXQVU5c"
+},
+{
+"title": "폰서트",
+"artist": "10CM",
+"id": "61pRq2zfsHo"
+},
+{
+"title": "Love story",
+"artist": "볼빨간사춘기",
+"id": "E35In9bsWh4"
+},
+{
+"title": "Give Love",
+"artist": "AKMU(악뮤)",
+"id": "i4FfovlhQSc"
+},
+{
+"title": "스노우볼",
+"artist": "볼빨간사춘기",
+"id": "bV4YFddpGUE"
+},
+{
+"title": "서랍",
+"artist": "10CM",
+"id": "0qRigzKmkno"
+},
+{
+"title": "벚꽃 엔딩",
+"artist": "버스커 버스커(Busker Busker)",
+"id": "tXV7dfvSefo"
+},
+{
+"title": "가을 아침",
+"artist": "아이유(IU)",
+"id": "V2Mzp7ewg9M"
+},
+{
+"title": "나만, 봄",
+"artist": "볼빨간사춘기",
+"id": "3nxbVGl-yzE"
+},
+{
+"title": "라라라",
+"artist": "이수영",
+"id": "1xrIqdRlW6c"
+},
+{
+"title": "우리가 이토록 사랑스러운 건 (Feat. 전소현)",
+"artist": "시월십사일 (1014)",
+"id": "E452lsezOsk"
+},
+{
+"title": "남이 될 수 있을까",
+"artist": "볼빨간사춘기 볼빨간사춘기",
+"id": "Z1pGxkXyDvc"
+},
+{
+"title": "가만히 안아줄게 (Feat. 정해일)",
+"artist": "시월십사일 (1014)",
+"id": "2W6fdONnsGg"
+},
+{
+"title": "서른 즈음에",
+"artist": "김광석",
+"id": "jppOzsPUi3k"
+},
+{
+"title": "레드 카펫",
+"artist": "문빛(Moonbit)",
+"id": "BByEy3RqUr8"
+},
+{
+"title": "잔상",
+"artist": "시월십사일 (1014)",
+"id": "m3a6x_YYZg4"
+},
+{
+"title": "동그라미",
+"artist": "최유리",
+"id": "FQttWOpmMT8"
+},
+{
+"title": "L’Amour, Les Baguettes, Paris",
+"artist": "스텔라장 (Stella Jang)",
+"id": "XtYGk-kvWP0"
+},
+{
+"title": "디데이",
+"artist": "문빛(Moonbit)",
+"id": "uwdKnPJVPU4"
+},
+{
+"title": "김성호의 회상",
+"artist": "김성호",
+"id": "FXfyvQl2bD0"
+},
+{
+"title": "잊어야 한다는 마음으로",
+"artist": "김광석",
+"id": "hvDOUl_DikM"
+},
+{
+"title": "널 향해 피어나",
+"artist": "문빛(Moonbit)",
+"id": "T-4Uzj9-trs"
+},
+{
+"title": "네 번째 겨울 (feat. 재희 of 마인드유)",
+"artist": "문빛(Moonbit)",
+"id": "O0UnxtZQxTc"
+},
+{
+"title": "너에게 난, 나에게 넌",
+"artist": "자전거 탄 풍경",
+"id": "5ysdHjaeGGU"
+},
+{
+"title": "이 계절은 우리의 색깔로",
+"artist": "소각소각",
+"id": "a8UOL79Vz2k"
 }
 ]
 },
@@ -4850,6 +6154,155 @@
 "G-DRAGON Today (Feat. 김종완 of Nell)": "94Fo2CEiTms",
 "G-DRAGON Breathe": "8pin-6JrdHY",
 "G-DRAGON 쿠데타 (COUP D'ETAT) (Feat. Diplo & Baauer)": "C8T6771Sdj8",
-"G-DRAGON 나만 바라봐(Part2) : G-Dragon": "fgeLV6x-FL0"
+"G-DRAGON 나만 바라봐(Part2) : G-Dragon": "fgeLV6x-FL0",
+"에픽하이 (EPIK HIGH) 에픽하이 (EPIK HIGH) 미장센": "pTziJ4RaYnk",
+"도경수(D.O.) Popcorn": "fw77hyiICu8",
+"AKMU(악뮤) 기쁨, 슬픔, 아름다운 마음": "SNn_H_Q2moo",
+"AKMU(악뮤) 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지": "mZz9uYdj_v4",
+"폴킴(Paul Kim) 모든 날, 모든 순간 (Every day, Every Moment)": "nq0BYGyH2Do",
+"EXO 첫 눈": "mHe3amVvtVo",
+"조째즈 모르시나요(PROD.로코베리)": "tfmwbxBKPh0",
+"너드커넥션(Nerd Connection) 그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))": "iFtDTa99HKI",
+"임현정 사랑은 봄비처럼... 이별은 겨울비처럼": "oHReHugZd6Y",
+"정승환 훨훨": "kQNDncWqq3M",
+"이무진 눈이 오잖아(Feat.헤이즈)": "-axanJNPbqg",
+"서도아[Do-A] 지금 이 순간 내 곁에 머물러줘": "nbtRDU00cv8",
+"정승환 눈사람": "7V8JI93Lov4",
+"서도아[Do-A] 그 사람 너라서": "wRjzvxI1PEw",
+"이무진 파스텔": "mYrC-EeiNPg",
+"아이유(IU) Love wins all": "JleoAppaxi0",
+"도아지환 사랑.. 슬프고도 우습다": "MDeCknZpLCo",
+"태연 (TAEYEON) 사계 (Four Seasons)": "_LvHIVItJHM",
+"도경수(D.O.) Darling": "KSeciQOgsWM",
+"정승환 마치 오늘처럼": "0y9k15wI2zI",
+"태연 (TAEYEON) Hear Me Out": "HNPReoxw8MQ",
+"박재정 계절의 끝": "MR0KHW5dapQ",
+"오반(OVAN) Flower": "mCXvMohcfP8",
+"아이유(IU) 밤편지": "EjMTw4xLcBI",
+"순순희(기태) 순순희(기태) 흰눈(2027)": "afZgcZ3XDxY",
+"김동률 다시 사랑한다 말할까": "r9-Lcjay-L0",
+"케이지환 네가 있어 하루를 살아": "crjw1vh29Nc",
+"범진 인사": "bbqr6NkJ88A",
+"경서예지 경서예지 다정히 내 이름을 부르면": "etugD1bQkoA",
+"서도아[Do-A] 우리 다시 걷자": "xauOxtkCJ2M",
+"베스티(BESTie) 연애의 조건 (Love Options)": "NPqtL1dtrlA",
+"A2O A2O NEON": "D968qfUZMUE",
+"ATEEZ(에이티즈) BAD": "-q_S27LbNKU",
+"아이오아이(I.O.I) 갑자기": "Jxgbfc89hNI",
+"아일릿(ILLIT) It′s Me": "bMhDJ0S0OBA",
+"ATEEZ(에이티즈) Drip": "iqQWCYMlMw0",
+"YENA (최예나) 사쿠란보": "S5dTQf2y3iA",
+"도경수(D.O.) Guitarist": "puyMUt1Nhh0",
+"투모로우바이투게더 Angel Bite": "M9G4guYg-i8",
+"KiiiKiii (키키) Pop Off Pop Off": "bpYdX73przc",
+"아이유(IU) 이 별로부터": "nP1xjFX86Po",
+"TWS (투어스) 첫 만남은 계획대로 되지 않아": "hVAc1Vf2ITU",
+"RESCENE (리센느) Pinball": "B8JJ8RNM-60",
+"아일릿(ILLIT) NOT CUTE ANYMORE": "x_RYZsOfpKY",
+"RESCENE (리센느) Runaway": "rsZwrTNklos",
+"로제(ROSÉ) 로제(ROSÉ) APT.": "ekr2nIex040",
+"멜로망스(MeloMance) 사랑인가 봐": "McidaTgrQB0",
+"아일릿(ILLIT) Magnetic": "Vk5-c_v4gMU",
+"한로로 0+0": "AXx3pu6YQmQ",
+"박다혜 박다혜 시작의 아이 ❍": "zMWaQ-D0g3o",
+"리도어 (Redoor) 영원은 그렇듯": "JNy_pVfs6yQ",
+"머무르 어른인 척 하는 중": "DUMUAz96l3w",
+"너드커넥션(Nerd Connection) 좋은 밤 좋은 꿈": "mTonMiKVZRw",
+"Sung Yeun & Cuzco Ma Father": "OZ-qBsWPeZA",
+"볼빨간사춘기 사랑할 수밖에": "fIgio5uYCaY",
+"마크툽(MAKTUB) 시작의 아이": "3XDf5Ke2Zj8",
+"숀 (SHAUN) Way Back Home": "lbuqH3GdoGY",
+"순순희(기태) 순순희(기태) 떠나가요, 떠나지마요 : 시대를 초월한 마음": "aYP1jFT6r58",
+"최유리 잘 지내자, 우리": "l7OLviBFHGo",
+"10CM 그라데이션": "AIDnxCB5wBw",
+"우정하 STOP": "hBO5ggXvfvo",
+"우정하 MY FRIEND": "Am7PO8hMbY0",
+"우정하 Pain": "6sau_UNiPkc",
+"검정치마 한시 오분 (1:05)": "-_r_Y5nuHlo",
+"볼빨간사춘기 여행": "xRbPAVnqtcs",
+"우정하 THIRST": "32efGc8HbLc",
+"황가람 미치게 그리워서": "EZq-SAnSizw",
+"우정하 Drop It": "AP6p2kpsy2s",
+"장혜진 다른 사람 옆에 너": "NcRU_adVJps",
+"BIG Naughty (서동현) 정이라고 하자 (Feat. 10CM)": "iZEXqZoIK_Q",
+"마크툽(MAKTUB) 오늘도 빛나는 너에게 (To You My Light) (Feat.이라온)": "dmSUBdk4SY4",
+"잔나비 뜨거운 여름밤은 가고 남은 건 볼품없지만": "J7klzJ9auE0",
+"우정하 COMMENT": "bu3eIEv59yA",
+"멜로망스(MeloMance) 선물": "wTCU8wOFq5E",
+"우정하 DECOY": "oIgcYOHMqxk",
+"머무르 우리 영원 할 수 없대도": "dhLh7xfBjco",
+"이하얀 You!": "ONGcQuH_3oM",
+"잔나비 사랑하긴 했었나요 스쳐가는 인연이었나요 짧지않은 우리 함께했던 시간들이 자꾸 내 마음을 가둬두네": "TwF8O4-rEZQ",
+"로제(ROSÉ) toxic till the end": "saofySnR4z4",
+"AKMU(악뮤) 소문의 낙원": "D54StAZFUrc",
+"AKMU(악뮤) 손님": "UiUPgx8MmG0",
+"Velvet Arcade 너밖에 안 보여(feat. 서도아)": "8kQQ-dSXprw",
+"솔진 (soul_Jin) Call My Name": "CBM643WSIRA",
+"넬(NELL) 기억을 걷는 시간": "0bTCIbyvBBc",
+"로이킴 크게 울어라": "TNyocf-RjTk",
+"DAY6 (데이식스) Lovin′ the Christmas": "wiEvZ8HNQRE",
+"부활 Never Ending Story": "VWqcR2cSBnk",
+"이무진 밤무대": "XpjneS59vQU",
+"혁오 (HYUKOH) TOMBOY": "pC6tPEaAiYU",
+"자우림(Jaurim) 스물다섯, 스물하나": "XVLF2e8lCHo",
+"한로로 시간을 달리네": "yVvZzXWwIBU",
+"머무르 다들 이렇게 사는걸까": "70wRHFS3MtM",
+"AKMU(악뮤) 봄 색깔": "EiHLut1GrvM",
+"연준 Ice Cream": "ihvuwqlGHXs",
+"AKMU(악뮤) 벌레를 내고": "q8mtu2dAH1o",
+"로제(ROSÉ) new trick": "wjHsyPPL-Os",
+"버즈 겁쟁이": "G7eLG4Tnc9c",
+"검정치마 Antifreeze": "S6m4nYIO0Mw",
+"JIMA(지마) to the light": "C5xAAPz0aWg",
+"KAINI(카이니) 비밀 아지트": "7WpUWgc6D34",
+"버즈 나에게로 떠나는 여행": "iYvYpvG0FFA",
+"Hari Heaven See you again": "vTnWFT3DvVA",
+"검정치마 EVERYTHING": "K4giYflGxAY",
+"델리 스파이스(Deli Spice) 고백": "F0aPN-ZiZlA",
+"AKMU(악뮤) 오랜 날 오랜 밤": "wEQpfil0IYA",
+"최유리 밤, 바다": "rKUmYKHu-FI",
+"AKMU(악뮤) 후라이의 꿈": "3kGAlp_PNUg",
+"Voory Orange Girl": "jqUJf49IgUQ",
+"YuYu remote": "3XDwRrYk3Pg",
+"Lidaon 비밀 처방전": "J_Q_haDlb1s",
+"보리(Bori) HORIZON": "sgnef_TMp08",
+"RINNS 달빛도둑": "_eP36sUvLv0",
+"유연 파전": "KGLG4EQApvU",
+"habbin 영화보다": "T8-KWsNqrBE",
+"백아(Baek A) 첫사랑": "54vt4Nalaa8",
+"monday 각자": "_xkrzB7dljQ",
+"혜주 물보다": "1r0kUCeOCDs",
+"monday 헤어져도": "XLZpfRWMXtM",
+"Clala Choi 파도는 조용히": "zDD6c-r0joQ",
+"혜주 너를 떠나": "ZmUiOCxGyYo",
+"BIGBANG (빅뱅) IF YOU": "rdCqex1k5Lo",
+"Mogle Lee Dream And Fly": "VDw4XRjtMx4",
+"monday 무드등": "Ctke8sLb7hY",
+"허각 허각 오래된 노래": "JzIT15DkZyI",
+"10CM 스토커": "mRIGDXQVU5c",
+"10CM 폰서트": "61pRq2zfsHo",
+"볼빨간사춘기 Love story": "E35In9bsWh4",
+"AKMU(악뮤) Give Love": "i4FfovlhQSc",
+"볼빨간사춘기 스노우볼": "bV4YFddpGUE",
+"10CM 서랍": "0qRigzKmkno",
+"버스커 버스커(Busker Busker) 벚꽃 엔딩": "tXV7dfvSefo",
+"아이유(IU) 가을 아침": "V2Mzp7ewg9M",
+"볼빨간사춘기 나만, 봄": "3nxbVGl-yzE",
+"이수영 라라라": "1xrIqdRlW6c",
+"시월십사일 (1014) 우리가 이토록 사랑스러운 건 (Feat. 전소현)": "E452lsezOsk",
+"볼빨간사춘기 볼빨간사춘기 남이 될 수 있을까": "Z1pGxkXyDvc",
+"시월십사일 (1014) 가만히 안아줄게 (Feat. 정해일)": "2W6fdONnsGg",
+"김광석 서른 즈음에": "jppOzsPUi3k",
+"문빛(Moonbit) 레드 카펫": "BByEy3RqUr8",
+"시월십사일 (1014) 잔상": "m3a6x_YYZg4",
+"최유리 동그라미": "FQttWOpmMT8",
+"스텔라장 (Stella Jang) L’Amour, Les Baguettes, Paris": "XtYGk-kvWP0",
+"문빛(Moonbit) 디데이": "uwdKnPJVPU4",
+"김성호 김성호의 회상": "FXfyvQl2bD0",
+"김광석 잊어야 한다는 마음으로": "hvDOUl_DikM",
+"문빛(Moonbit) 널 향해 피어나": "T-4Uzj9-trs",
+"문빛(Moonbit) 네 번째 겨울 (feat. 재희 of 마인드유)": "O0UnxtZQxTc",
+"자전거 탄 풍경 너에게 난, 나에게 넌": "5ysdHjaeGGU",
+"소각소각 이 계절은 우리의 색깔로": "a8UOL79Vz2k"
 }
 }
