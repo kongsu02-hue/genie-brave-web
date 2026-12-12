@@ -52,7 +52,7 @@ li small{color:var(--mut)}
   <label><input type="checkbox" id="auto"> 페이지 열면 자동 재생 (마지막 차트 이어서)</label>
   <label><input type="checkbox" id="shuf"> 섞어서 재생</label>
  </div>
- <div class="st">화면을 끄거나 다른 앱을 써도 계속 들으려면 브레이브 설정 → 미디어 → <b>백그라운드 재생</b>을 켜 주세요. 이 탭을 닫으면 멈춥니다. 광고가 보이면 위의 <b>광고 없이 유튜브에서 이어 듣기</b>를 누르세요. 유튜브 사이트에서 재생목록으로 열려 브레이브 광고 차단이 그대로 적용되고, 곡이 끝나면 다음 곡으로 넘어갑니다.</div>
+ <div class="st">화면을 끄거나 다른 앱을 써도 계속 들으려면 브레이브 설정 → 미디어 → <b>백그라운드 재생</b>을 켜고, 주소창에 <b>brave://flags</b> 입력 → "background video" 검색 → <b>Enabled</b>로 바꾼 뒤 브레이브를 다시 시작하세요. 재생을 시작할 때 화면을 한 번 눌러 주셔야 합니다. 이 탭을 닫으면 멈춥니다. 광고가 보이면 위의 <b>광고 없이 유튜브에서 이어 듣기</b>를 누르세요. 유튜브 사이트에서 재생목록으로 열려 브레이브 광고 차단이 그대로 적용되고, 곡이 끝나면 다음 곡으로 넘어갑니다.</div>
  <input id="find" placeholder="전체 차트에서 가수·제목 찾기 (예: 아이유)" aria-label="검색" style="width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px">
  <div class="st" id="st"></div>
  <ol id="list"></ol>
@@ -100,7 +100,23 @@ const pauseU=()=>{userPaused=true;ready&&player.pauseVideo()},playU=()=>{userPau
 // 화면이 꺼지거나 다른 앱으로 가서 브라우저가 멈추면 다시 재생 (사용자가 멈춘 경우는 제외)
 const keepAlive=()=>{if(!ready||userPaused||pos<0)return;const st=player.getPlayerState();if(st===2||st===-1||st===5)player.playVideo()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden){setTimeout(keepAlive,400);setTimeout(keepAlive,1500)}});
-setInterval(()=>{if(document.hidden)keepAlive()},5000);
+setInterval(()=>{if(document.hidden)keepAlive()},3000);
+// 무음 오디오를 계속 틀어 두어 브라우저가 탭을 '소리 나는 탭'으로 보고 잠재우지 않게 함
+let silent=null;
+function startSilent(){
+ if(silent)return;
+ try{
+  const sr=8000,n=sr*2,b=new ArrayBuffer(44+n*2),v=new DataView(b);
+  const w=(o,t)=>[...t].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));
+  w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
+  for(let i=0;i<n;i++)v.setInt16(44+i*2,(i%2?1:-1),true);
+  silent=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/wav'})));silent.loop=true;silent.volume=0.01;
+  silent.play().catch(()=>{silent=null});
+ }catch(e){silent=null}
+}
+document.addEventListener('click',startSilent,{capture:true});
+document.addEventListener('touchend',startSilent,{capture:true});
 window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',playerVars:{playsinline:1,rel:0},events:{
  onReady(){ready=true;if(pending){player.loadVideoById(pending);pending=null}},
  onStateChange(e){if(e.data===YT.PlayerState.ENDED)next();if(e.data===YT.PlayerState.PLAYING){fails=0;$('tog').textContent='⏸ 정지'}if(e.data===YT.PlayerState.PAUSED)$('tog').textContent='▶ 재생'},
