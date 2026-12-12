@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>지니 차트 플레이어</title>
+<title>뮤직 차트 플레이어</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0b1d23);--top:#0f3b46;--ink:light-dark(#14222a,#e9f1f2);--mut:light-dark(#5b6b72,#9fb3b8);--acc:#ff6a2b;--card:light-dark(#fff,#13262c);--line:light-dark(#e3e6e8,#24373d)}
@@ -35,7 +35,7 @@ li small{color:var(--mut)}
 @media(max-width:560px){.pick{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="in">
- <h1>지니 차트 플레이어</h1><div class="upd" id="upd">차트 불러오는 중…</div>
+ <h1>뮤직 차트 플레이어</h1><div class="upd" id="upd">차트 불러오는 중…</div>
  <div class="vid"><div id="yt"></div></div>
  <div class="now" id="now">곡을 고르면 재생됩니다<small></small></div>
  <div class="ctl"><button id="prev" aria-label="이전 곡">⏮ 이전</button><button id="tog" class="big" aria-label="재생/일시정지">▶ 재생</button><button id="next" aria-label="다음 곡">다음 ⏭</button></div>
@@ -60,7 +60,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem('gp.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('gp.'+k,JSON.stringify(v))}catch(e){}}};
 let data={charts:[]},q=[],order=[],pos=-1,key='',player,ready=false,fails=0,pending=null;
-const src={"지니":"지니","멜론":"멜론(지니 대체)","벅스":"벅스(지니 대체)"};
+const src={"지니":"뮤직","멜론":"멜론","벅스":"벅스"};
 
 function setChart(k,start,autoplay){
  let c,label;
