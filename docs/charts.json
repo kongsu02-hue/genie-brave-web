@@ -1,6 +1,6 @@
 {
 "v": 2,
-"updated": "2026-12-12 12:46",
+"updated": "2026-12-12 12:59",
 "charts": [
 {
 "key": "monthly",
@@ -3077,14 +3077,516 @@
 {
 "key": "genre:가요-랩/힙합",
 "label": "가요 · 랩/힙합",
-"source": null,
-"songs": []
+"source": "벅스",
+"songs": [
+{
+"title": "기립 (GiiiRIP)",
+"artist": "BIGBANG (빅뱅)",
+"id": "EWLIVoDJ26s"
+},
+{
+"title": "미장센",
+"artist": "에픽하이 (EPIK HIGH) 에픽하이 (EPIK HIGH)",
+"id": "pTziJ4RaYnk"
+},
+{
+"title": "BiiiG",
+"artist": "BIGBANG (빅뱅)",
+"id": "L8ZnXgbyUuc"
+},
+{
+"title": "HOME SWEET HOME (feat. 태양, 대성)",
+"artist": "G-DRAGON",
+"id": "QtFNIZV_RO8"
+},
+{
+"title": "노스탈지아",
+"artist": "BIG Naughty (서동현)",
+"id": "lCev6efEaY8"
+},
+{
+"title": "하지하지마",
+"artist": "GOT7 (갓세븐)",
+"id": "tjTIdrHHTKs"
+},
+{
+"title": "NO F**KERY (Feat. 양홍원, 아라흔)",
+"artist": "식케이 (Sik-K) 식케이 (Sik-K)",
+"id": "hIPb5B4_voA"
+},
+{
+"title": "로맨틱 겨울 (feat. 김진호 Of SG워너비)",
+"artist": "김진표(JP)",
+"id": "bb6r7rGCCHM"
+},
+{
+"title": "ONE MORE TIME",
+"artist": "ALLDAY PROJECT",
+"id": "OgEwJ8a1OoY"
+},
+{
+"title": "WDA (Whole Different Animal) (Feat. G-DRAGON)",
+"artist": "aespa",
+"id": "iTJSbJtS8MU"
+},
+{
+"title": "OK OK OK (Feat. ZICO)",
+"artist": "식케이 (Sik-K) 식케이 (Sik-K)",
+"id": "5s1TGgDndPs"
+},
+{
+"title": "춤 (CHOOM)",
+"artist": "BABYMONSTER",
+"id": "wqSHogLRtJI"
+},
+{
+"title": "하루하루",
+"artist": "BIGBANG (빅뱅)",
+"id": "gpF4Z6YRG9c"
+},
+{
+"title": "Drive Life",
+"artist": "CUZCO",
+"id": "ursd1Uv_9oE"
+},
+{
+"title": "붉은 노을",
+"artist": "BIGBANG (빅뱅)",
+"id": "eyUZPAIGcvc"
+},
+{
+"title": "Love Love Love (feat. 융진 Of Casker)",
+"artist": "에픽하이 (EPIK HIGH)",
+"id": "Kv-Aqwttwzo"
+},
+{
+"title": "Small girl (feat. 도경수(D.O.))",
+"artist": "이영지",
+"id": "11iZcYbq_is"
+},
+{
+"title": "Ma Father",
+"artist": "Sung Yeun & Cuzco",
+"id": "OZ-qBsWPeZA"
+},
+{
+"title": "You're Shining Star",
+"artist": "CUZCO",
+"id": "hJrlIxiDJmw"
+},
+{
+"title": "TOO BAD (feat. Anderson .Paak)",
+"artist": "G-DRAGON",
+"id": "o9DhvbqYzns"
+},
+{
+"title": "Restart",
+"artist": "CUZCO",
+"id": "ZFfNReRd5_o"
+},
+{
+"title": "Oh NO! (Feat. 성연 (SUNGYEON))",
+"artist": "CUZCO",
+"id": "KhLUX_b2Ml8"
+},
+{
+"title": "거짓말",
+"artist": "BIGBANG (빅뱅)",
+"id": "ZwKA-9t3T8E"
+},
+{
+"title": "우산 (feat. 윤하)",
+"artist": "에픽하이 (EPIK HIGH)",
+"id": "NIPtyAKxlRs"
+},
+{
+"title": "어땠을까 (feat. 박정현)",
+"artist": "싸이 (PSY)",
+"id": "iT267zwmFBw"
+},
+{
+"title": "HIPHOP DRANKARD",
+"artist": "CUZCO",
+"id": "faHzhR4wJns"
+},
+{
+"title": "Y (Please Tell Me Why)",
+"artist": "프리스타일(Free Style)",
+"id": "dYIT_jeUBKg"
+},
+{
+"title": "비도 오고 그래서 (Feat. 신용재)",
+"artist": "헤이즈(Heize)",
+"id": "afxLaQiLu-o"
+},
+{
+"title": "봄날",
+"artist": "방탄소년단",
+"id": "xEeFrLSkMm8"
+},
+{
+"title": "죽일 놈 (Guilty)",
+"artist": "다이나믹 듀오",
+"id": "ppjRIEgcXIY"
+},
+{
+"title": "Body to Body",
+"artist": "방탄소년단",
+"id": "uqfF_qv477k"
+},
+{
+"title": "Pain",
+"artist": "우정하",
+"id": "6sau_UNiPkc"
+},
+{
+"title": "Ballerino (발레리노) (Feat. Ali)",
+"artist": "리쌍(Leessang)",
+"id": "G3qS8dD4kOk"
+},
+{
+"title": "My Love",
+"artist": "CUZCO",
+"id": "MYGnUtl3__k"
+},
+{
+"title": "연애대상",
+"artist": "딘딘 (DINDIN)",
+"id": "a5L1ZOXVXBw"
+},
+{
+"title": "그땐 그땐 그땐",
+"artist": "슈프림팀(Supreme Team) 슈프림팀(Supreme Team)",
+"id": "D4QDyE1OPFY"
+},
+{
+"title": "PO￦ER",
+"artist": "G-DRAGON",
+"id": "NMjhjrBIrG8"
+},
+{
+"title": "뜨거운 안녕 (feat. 성시경)",
+"artist": "싸이 (PSY)",
+"id": "aBrusQhgtWI"
+},
+{
+"title": "시차 (We Are) (Feat. 로꼬 & GRAY)",
+"artist": "우원재",
+"id": "H04mbKV44so"
+},
+{
+"title": "And July (feat. DEAN, DJ Friz)",
+"artist": "헤이즈(Heize)",
+"id": "MKuoYVUYrsQ"
+},
+{
+"title": "거리에서 (Feat. ASH ISLAND)",
+"artist": "릴러말즈 (Leellamarz)",
+"id": "XEfle_XvYiw"
+},
+{
+"title": "Dear Father",
+"artist": "우정하",
+"id": "jwcKCqHDsk0"
+},
+{
+"title": "GO WITH THE FLOW (Feat. BewhY)",
+"artist": "식케이 (Sik-K) 식케이 (Sik-K)",
+"id": "JKtfFMmOsFc"
+},
+{
+"title": "마지막 인사",
+"artist": "BIGBANG (빅뱅)",
+"id": "0oWhFdNJfvw"
+},
+{
+"title": "It's You (Feat. NO:EL)",
+"artist": "한요한",
+"id": "O2ZgYovuVfg"
+},
+{
+"title": "Tic Tac Toe",
+"artist": "온유 (ONEW) 온유 (ONEW)",
+"id": "0-SEQ5Z6-LE"
+},
+{
+"title": "Dreamer",
+"artist": "우정하",
+"id": "UNgGwsO1AS8"
+},
+{
+"title": "삐딱하게 (Crooked)",
+"artist": "G-DRAGON",
+"id": "RKhsHGfrFmY"
+},
+{
+"title": "BIRD (Feat. 박남진)",
+"artist": "우정하",
+"id": "H0hrHpMyS1M"
+},
+{
+"title": "나그네 (Traveler)",
+"artist": "우정하",
+"id": "t_vdW0Z5zZo"
+}
+]
 },
 {
 "key": "genre:가요-R&B/Soul",
 "label": "가요 · R&B/Soul",
-"source": null,
-"songs": []
+"source": "벅스",
+"songs": [
+{
+"title": "Love is Blind (Feat. Jung Kook of BTS)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "12s3TIigzeI"
+},
+{
+"title": "삐그덕 (Feat. 아이유)",
+"artist": "Crush",
+"id": "P9uWE81TXao"
+},
+{
+"title": "Unspecial",
+"artist": "태연 (TAEYEON)",
+"id": "facbcD1b2B4"
+},
+{
+"title": "Dear my crazy soulmate",
+"artist": "아이유(IU)",
+"id": "RdUV9Ms5GM4"
+},
+{
+"title": "Prankstar (Feat. DPR IAN)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "fKUKduhTP9I"
+},
+{
+"title": "Less than a Lover",
+"artist": "제니 (JENNIE)",
+"id": "f0Nz2Nxuu8E"
+},
+{
+"title": "Eyes (Feat. Crush)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "odnmIhh8Axs"
+},
+{
+"title": "In My Head",
+"artist": "태연 (TAEYEON)",
+"id": "E39Tr204EcE"
+},
+{
+"title": "Must Have Love (우리들의 겨울)",
+"artist": "SG워너비 SG워너비",
+"id": "_RFdjrKyGqY"
+},
+{
+"title": "Kaylee (Feat. DIMO REX)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "RsbwaXJJssQ"
+},
+{
+"title": "No Rules",
+"artist": "태연 (TAEYEON)",
+"id": "xBs7-jHG_K8"
+},
+{
+"title": "Sink! (Feat. WOODZ)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "jW2a1JbwRpo"
+},
+{
+"title": "시작의 아이 ❍",
+"artist": "박다혜 박다혜",
+"id": "zMWaQ-D0g3o"
+},
+{
+"title": "Only Lover",
+"artist": "태연 (TAEYEON)",
+"id": "CmcQx1_oR7M"
+},
+{
+"title": "다시는 오지 않을 밤",
+"artist": "성연(SUNGYEON)",
+"id": "Rtxq3w9aXRE"
+},
+{
+"title": "벌써 일년",
+"artist": "브라운 아이즈(Brown Eyes)",
+"id": "LZlIqfMn4cc"
+},
+{
+"title": "Home (Feat. Young K (DAY6))",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "DnoR8Oklm9Y"
+},
+{
+"title": "눈의 꽃",
+"artist": "박효신",
+"id": "isUdfdszLXs"
+},
+{
+"title": "아직 방안에 남아있는 너의 온기(feat.채민[ChaeMin])",
+"artist": "Velvet Arcade",
+"id": "ZR4zdenHh1Y"
+},
+{
+"title": "가을끝에서..",
+"artist": "루코",
+"id": "mFqWsgKa7qc"
+},
+{
+"title": "SWIM",
+"artist": "방탄소년단",
+"id": "b4iVv91Z6lY"
+},
+{
+"title": "Floating",
+"artist": "태연 (TAEYEON)",
+"id": "k17c9yqli80"
+},
+{
+"title": "FALLEN ANGEL",
+"artist": "제니 (JENNIE)",
+"id": "Qt6Y9_7QeHQ"
+},
+{
+"title": "Taxi",
+"artist": "태연 (TAEYEON)",
+"id": "3gyejyJD0u4"
+},
+{
+"title": "To. X",
+"artist": "태연 (TAEYEON)",
+"id": "5_n6t9G2TUQ"
+},
+{
+"title": "Toothache",
+"artist": "태연 (TAEYEON)",
+"id": "PfTJHd-05IA"
+},
+{
+"title": "Timeless",
+"artist": "SG워너비",
+"id": "SJk5Nks2Xvg"
+},
+{
+"title": "Parachute",
+"artist": "태연 (TAEYEON)",
+"id": "bfQBv7pa5tU"
+},
+{
+"title": "Angel Number 999 (Feat. 김민하)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "B5JcSaye6nY"
+},
+{
+"title": "WDYLM",
+"artist": "태연 (TAEYEON)",
+"id": "9R8SdpPwh0g"
+},
+{
+"title": "Nobody’s Baby",
+"artist": "태연 (TAEYEON)",
+"id": "NBxniamGfJo"
+},
+{
+"title": "매일 크리스마스 (Everyday Christmas)",
+"artist": "다비치",
+"id": "UKmzMaAtzoE"
+},
+{
+"title": "Candy Interlude (Feat. Bryan Chase, Cero Ismael)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "9xtVhASCbVE"
+},
+{
+"title": "With My Heart",
+"artist": "성연(SUNGYEON)",
+"id": "6P9Vy37tGhc"
+},
+{
+"title": "시작의 아이",
+"artist": "마크툽(MAKTUB)",
+"id": "3XDf5Ke2Zj8"
+},
+{
+"title": "Body Language (Feat. Joyce Wrice)",
+"artist": "코드 쿤스트",
+"id": "hGSLEa_P1wc"
+},
+{
+"title": "Writings On The Wall (Feat. Mack Keane)",
+"artist": "코드 쿤스트",
+"id": "Rp1CfXxheV8"
+},
+{
+"title": "무제(無題) (Untitled, 2014)",
+"artist": "G-DRAGON",
+"id": "9kaCAbIXuyg"
+},
+{
+"title": "Bittersweet Life (Feat. Colde)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "yx3634CmU5o"
+},
+{
+"title": "Find Me (Feat. 이레(E.Re))",
+"artist": "S.S.M.P (SsoulMuzicProject)",
+"id": "6N6EyDRkFCo"
+},
+{
+"title": "Square (2017)",
+"artist": "백예린 (Yerin Baek)",
+"id": "4iFP_wd6QU8"
+},
+{
+"title": "그런일은",
+"artist": "박화요비",
+"id": "x59B0NTrgQI"
+},
+{
+"title": "Insomnia",
+"artist": "RIIZE",
+"id": "RgkoXU4BlOE"
+},
+{
+"title": "...사랑했잖아...",
+"artist": "린(LYn)",
+"id": "q1CcPpfxDdg"
+},
+{
+"title": "사랑은...향기를 남기고",
+"artist": "테이(Tei)",
+"id": "gMLACe6GXfI"
+},
+{
+"title": "I Touch Myself (Feat. DeVita)",
+"artist": "코드 쿤스트 코드 쿤스트",
+"id": "OqoHxg-Tvtc"
+},
+{
+"title": "그땐 그땐 그땐",
+"artist": "슈프림팀(Supreme Team) 슈프림팀(Supreme Team)",
+"id": "D4QDyE1OPFY"
+},
+{
+"title": "나는 괜찮을까요",
+"artist": "진영 (GOT7)",
+"id": "JXxZrDlHDcc"
+},
+{
+"title": "헤픈 우연",
+"artist": "헤이즈(Heize)",
+"id": "AJPLgrfBiBo"
+},
+{
+"title": "사랑의 인사",
+"artist": "씨야(SeeYa)",
+"id": "Mc-JacZOZ6k"
+}
+]
 },
 {
 "key": "genre:가요-인디",
@@ -3603,8 +4105,259 @@
 {
 "key": "genre:가요-트로트",
 "label": "가요 · 트로트",
-"source": null,
-"songs": []
+"source": "벅스",
+"songs": [
+{
+"title": "마지막 밤차",
+"artist": "찐이",
+"id": "5-6De-vTKNU"
+},
+{
+"title": "당신이 좋아",
+"artist": "찐이",
+"id": "pGakCwJ354M"
+},
+{
+"title": "커피 엘레지",
+"artist": "에녹(Enoch)",
+"id": "rD-XK6HHZlM"
+},
+{
+"title": "초혼",
+"artist": "장윤정",
+"id": "j7p0pVF17dE"
+},
+{
+"title": "이제 나만 믿어요",
+"artist": "임영웅",
+"id": "wByggzZptaA"
+},
+{
+"title": "울고있네요",
+"artist": "혜원이",
+"id": "z05W-FU3XxE"
+},
+{
+"title": "사랑아",
+"artist": "정희",
+"id": "v3F04LNveUY"
+},
+{
+"title": "별빛 같은 나의 사랑아",
+"artist": "임영웅",
+"id": "oQW9lY1ZAJA"
+},
+{
+"title": "평행선",
+"artist": "문희옥",
+"id": "bIAUt2FVZUM"
+},
+{
+"title": "여백",
+"artist": "정동원 (JD1)",
+"id": "rlRrWB8wB1I"
+},
+{
+"title": "독백",
+"artist": "정동원 (JD1)",
+"id": "RcJMPMH3sw8"
+},
+{
+"title": "안동역에서",
+"artist": "진성",
+"id": "w5j1-8Dmew0"
+},
+{
+"title": "사랑아",
+"artist": "장윤정",
+"id": "mejCitl_Rn4"
+},
+{
+"title": "아모르 파티",
+"artist": "김연자",
+"id": "OzAZIxkBZso"
+},
+{
+"title": "테스형!",
+"artist": "나훈아",
+"id": "8cNz9awcVqg"
+},
+{
+"title": "녹아 버려요",
+"artist": "박지현",
+"id": "57FZYFGriGA"
+},
+{
+"title": "오늘 밤에",
+"artist": "홍진영",
+"id": "lxAz6ASZNkI"
+},
+{
+"title": "목포행 완행열차",
+"artist": "장윤정",
+"id": "89yRoGEnlEQ"
+},
+{
+"title": "사랑 참",
+"artist": "장윤정",
+"id": "MNTzt1SJADA"
+},
+{
+"title": "거짓말",
+"artist": "조항조",
+"id": "fL_oM9knsRI"
+},
+{
+"title": "니가 왜 거기서 나와 (Narr. 고은아)",
+"artist": "영탁",
+"id": "_-6W_DGAEsE"
+},
+{
+"title": "오라버니",
+"artist": "금잔디",
+"id": "DYfjG3jhA64"
+},
+{
+"title": "막걸리 한잔",
+"artist": "영탁",
+"id": "npXaoOA2yS0"
+},
+{
+"title": "어느 60대 노부부이야기",
+"artist": "임영웅",
+"id": "cKp4W5Iu95Q"
+},
+{
+"title": "산다는 건 (Cheer Up)",
+"artist": "홍진영",
+"id": "RYV1s0ylNFM"
+},
+{
+"title": "미운사랑",
+"artist": "진미령",
+"id": "7Uu_K0R3yuY"
+},
+{
+"title": "서울의 달",
+"artist": "송가인",
+"id": "Id9FpbKA40U"
+},
+{
+"title": "다시 사랑한다면 (김필 Ver.)",
+"artist": "임영웅",
+"id": "8aCRNWFY8nc"
+},
+{
+"title": "고리",
+"artist": "정동원 (JD1)",
+"id": "ymsc-Y19MTk"
+},
+{
+"title": "내 이름 아시죠",
+"artist": "장민호",
+"id": "-zYhlQn6yVI"
+},
+{
+"title": "바램",
+"artist": "임영웅",
+"id": "QiQkOU7kP6I"
+},
+{
+"title": "하늘에",
+"artist": "장윤정",
+"id": "7PFdhwBc2dw"
+},
+{
+"title": "뱃놀이",
+"artist": "정동원 (JD1)",
+"id": "HpgGJyEE_20"
+},
+{
+"title": "남자라는 이유로",
+"artist": "조항조",
+"id": "sUOy3aOTPZ4"
+},
+{
+"title": "보릿고개",
+"artist": "진성",
+"id": "Gw2g8JHzOtE"
+},
+{
+"title": "잘가요 내사랑",
+"artist": "정동원 (JD1)",
+"id": "05un-yeeQ4I"
+},
+{
+"title": "사내",
+"artist": "나훈아",
+"id": "bR1x1bu5IHM"
+},
+{
+"title": "찐이야",
+"artist": "영탁",
+"id": "dNUncvc6mcM"
+},
+{
+"title": "물망초",
+"artist": "정동원 (JD1)",
+"id": "9_kOOA1OrZA"
+},
+{
+"title": "Easy Lover",
+"artist": "정동원 (JD1)",
+"id": "ncFqMb_I-g4"
+},
+{
+"title": "날 봐, 귀순",
+"artist": "대성",
+"id": "E9MtRQ-Xex8"
+},
+{
+"title": "세월",
+"artist": "조선힙합",
+"id": "mFw-enX5gbQ"
+},
+{
+"title": "꽃",
+"artist": "장윤정",
+"id": "cwOnpWfsQ_s"
+},
+{
+"title": "돼지토끼",
+"artist": "장윤정",
+"id": "yZOGnRcTjRQ"
+},
+{
+"title": "너 떠난후에",
+"artist": "장윤정",
+"id": "2rMk1HHjKlw"
+},
+{
+"title": "사랑을 고백할 나이",
+"artist": "정동원 (JD1)",
+"id": "-wVesCiPo6s"
+},
+{
+"title": "보라빛 엽서",
+"artist": "임영웅",
+"id": "XTYwPfh-mog"
+},
+{
+"title": "옆집누나",
+"artist": "장윤정",
+"id": "Ih09EaHyv7g"
+},
+{
+"title": "남자는 말합니다",
+"artist": "장민호",
+"id": "1FaA5j8DCqw"
+},
+{
+"title": "한잔해",
+"artist": "박군",
+"id": "3N5g9BgM1To"
+}
+]
 },
 {
 "key": "genre:가요-포크/블루스",
@@ -6303,6 +7056,131 @@
 "문빛(Moonbit) 널 향해 피어나": "T-4Uzj9-trs",
 "문빛(Moonbit) 네 번째 겨울 (feat. 재희 of 마인드유)": "O0UnxtZQxTc",
 "자전거 탄 풍경 너에게 난, 나에게 넌": "5ysdHjaeGGU",
-"소각소각 이 계절은 우리의 색깔로": "a8UOL79Vz2k"
+"소각소각 이 계절은 우리의 색깔로": "a8UOL79Vz2k",
+"G-DRAGON HOME SWEET HOME (feat. 태양, 대성)": "QtFNIZV_RO8",
+"GOT7 (갓세븐) 하지하지마": "tjTIdrHHTKs",
+"식케이 (Sik-K) 식케이 (Sik-K) NO F**KERY (Feat. 양홍원, 아라흔)": "hIPb5B4_voA",
+"김진표(JP) 로맨틱 겨울 (feat. 김진호 Of SG워너비)": "bb6r7rGCCHM",
+"ALLDAY PROJECT ONE MORE TIME": "OgEwJ8a1OoY",
+"식케이 (Sik-K) 식케이 (Sik-K) OK OK OK (Feat. ZICO)": "5s1TGgDndPs",
+"BABYMONSTER 춤 (CHOOM)": "wqSHogLRtJI",
+"BIGBANG (빅뱅) 하루하루": "gpF4Z6YRG9c",
+"CUZCO Drive Life": "ursd1Uv_9oE",
+"에픽하이 (EPIK HIGH) Love Love Love (feat. 융진 Of Casker)": "Kv-Aqwttwzo",
+"이영지 Small girl (feat. 도경수(D.O.))": "11iZcYbq_is",
+"CUZCO You're Shining Star": "hJrlIxiDJmw",
+"G-DRAGON TOO BAD (feat. Anderson .Paak)": "o9DhvbqYzns",
+"CUZCO Restart": "ZFfNReRd5_o",
+"CUZCO Oh NO! (Feat. 성연 (SUNGYEON))": "KhLUX_b2Ml8",
+"BIGBANG (빅뱅) 거짓말": "ZwKA-9t3T8E",
+"에픽하이 (EPIK HIGH) 우산 (feat. 윤하)": "NIPtyAKxlRs",
+"싸이 (PSY) 어땠을까 (feat. 박정현)": "iT267zwmFBw",
+"CUZCO HIPHOP DRANKARD": "faHzhR4wJns",
+"프리스타일(Free Style) Y (Please Tell Me Why)": "dYIT_jeUBKg",
+"헤이즈(Heize) 비도 오고 그래서 (Feat. 신용재)": "afxLaQiLu-o",
+"다이나믹 듀오 죽일 놈 (Guilty)": "ppjRIEgcXIY",
+"리쌍(Leessang) Ballerino (발레리노) (Feat. Ali)": "G3qS8dD4kOk",
+"CUZCO My Love": "MYGnUtl3__k",
+"딘딘 (DINDIN) 연애대상": "a5L1ZOXVXBw",
+"슈프림팀(Supreme Team) 슈프림팀(Supreme Team) 그땐 그땐 그땐": "D4QDyE1OPFY",
+"싸이 (PSY) 뜨거운 안녕 (feat. 성시경)": "aBrusQhgtWI",
+"우원재 시차 (We Are) (Feat. 로꼬 & GRAY)": "H04mbKV44so",
+"헤이즈(Heize) And July (feat. DEAN, DJ Friz)": "MKuoYVUYrsQ",
+"릴러말즈 (Leellamarz) 거리에서 (Feat. ASH ISLAND)": "XEfle_XvYiw",
+"우정하 Dear Father": "jwcKCqHDsk0",
+"식케이 (Sik-K) 식케이 (Sik-K) GO WITH THE FLOW (Feat. BewhY)": "JKtfFMmOsFc",
+"BIGBANG (빅뱅) 마지막 인사": "0oWhFdNJfvw",
+"한요한 It's You (Feat. NO:EL)": "O2ZgYovuVfg",
+"온유 (ONEW) 온유 (ONEW) Tic Tac Toe": "0-SEQ5Z6-LE",
+"우정하 Dreamer": "UNgGwsO1AS8",
+"우정하 BIRD (Feat. 박남진)": "H0hrHpMyS1M",
+"우정하 나그네 (Traveler)": "t_vdW0Z5zZo",
+"코드 쿤스트 코드 쿤스트 Love is Blind (Feat. Jung Kook of BTS)": "12s3TIigzeI",
+"태연 (TAEYEON) Unspecial": "facbcD1b2B4",
+"아이유(IU) Dear my crazy soulmate": "RdUV9Ms5GM4",
+"코드 쿤스트 코드 쿤스트 Prankstar (Feat. DPR IAN)": "fKUKduhTP9I",
+"제니 (JENNIE) Less than a Lover": "f0Nz2Nxuu8E",
+"코드 쿤스트 코드 쿤스트 Eyes (Feat. Crush)": "odnmIhh8Axs",
+"태연 (TAEYEON) In My Head": "E39Tr204EcE",
+"SG워너비 SG워너비 Must Have Love (우리들의 겨울)": "_RFdjrKyGqY",
+"코드 쿤스트 코드 쿤스트 Kaylee (Feat. DIMO REX)": "RsbwaXJJssQ",
+"태연 (TAEYEON) No Rules": "xBs7-jHG_K8",
+"코드 쿤스트 코드 쿤스트 Sink! (Feat. WOODZ)": "jW2a1JbwRpo",
+"태연 (TAEYEON) Only Lover": "CmcQx1_oR7M",
+"성연(SUNGYEON) 다시는 오지 않을 밤": "Rtxq3w9aXRE",
+"브라운 아이즈(Brown Eyes) 벌써 일년": "LZlIqfMn4cc",
+"코드 쿤스트 코드 쿤스트 Home (Feat. Young K (DAY6))": "DnoR8Oklm9Y",
+"Velvet Arcade 아직 방안에 남아있는 너의 온기(feat.채민[ChaeMin])": "ZR4zdenHh1Y",
+"루코 가을끝에서..": "mFqWsgKa7qc",
+"태연 (TAEYEON) Floating": "k17c9yqli80",
+"제니 (JENNIE) FALLEN ANGEL": "Qt6Y9_7QeHQ",
+"태연 (TAEYEON) Taxi": "3gyejyJD0u4",
+"태연 (TAEYEON) To. X": "5_n6t9G2TUQ",
+"태연 (TAEYEON) Toothache": "PfTJHd-05IA",
+"SG워너비 Timeless": "SJk5Nks2Xvg",
+"태연 (TAEYEON) Parachute": "bfQBv7pa5tU",
+"코드 쿤스트 코드 쿤스트 Angel Number 999 (Feat. 김민하)": "B5JcSaye6nY",
+"태연 (TAEYEON) WDYLM": "9R8SdpPwh0g",
+"태연 (TAEYEON) Nobody’s Baby": "NBxniamGfJo",
+"다비치 매일 크리스마스 (Everyday Christmas)": "UKmzMaAtzoE",
+"코드 쿤스트 코드 쿤스트 Candy Interlude (Feat. Bryan Chase, Cero Ismael)": "9xtVhASCbVE",
+"성연(SUNGYEON) With My Heart": "6P9Vy37tGhc",
+"코드 쿤스트 Body Language (Feat. Joyce Wrice)": "hGSLEa_P1wc",
+"코드 쿤스트 Writings On The Wall (Feat. Mack Keane)": "Rp1CfXxheV8",
+"코드 쿤스트 코드 쿤스트 Bittersweet Life (Feat. Colde)": "yx3634CmU5o",
+"S.S.M.P (SsoulMuzicProject) Find Me (Feat. 이레(E.Re))": "6N6EyDRkFCo",
+"백예린 (Yerin Baek) Square (2017)": "4iFP_wd6QU8",
+"박화요비 그런일은": "x59B0NTrgQI",
+"RIIZE Insomnia": "RgkoXU4BlOE",
+"린(LYn) ...사랑했잖아...": "q1CcPpfxDdg",
+"테이(Tei) 사랑은...향기를 남기고": "gMLACe6GXfI",
+"코드 쿤스트 코드 쿤스트 I Touch Myself (Feat. DeVita)": "OqoHxg-Tvtc",
+"진영 (GOT7) 나는 괜찮을까요": "JXxZrDlHDcc",
+"헤이즈(Heize) 헤픈 우연": "AJPLgrfBiBo",
+"씨야(SeeYa) 사랑의 인사": "Mc-JacZOZ6k",
+"찐이 마지막 밤차": "5-6De-vTKNU",
+"찐이 당신이 좋아": "pGakCwJ354M",
+"에녹(Enoch) 커피 엘레지": "rD-XK6HHZlM",
+"장윤정 초혼": "j7p0pVF17dE",
+"혜원이 울고있네요": "z05W-FU3XxE",
+"정희 사랑아": "v3F04LNveUY",
+"문희옥 평행선": "bIAUt2FVZUM",
+"정동원 (JD1) 여백": "rlRrWB8wB1I",
+"정동원 (JD1) 독백": "RcJMPMH3sw8",
+"진성 안동역에서": "w5j1-8Dmew0",
+"장윤정 사랑아": "mejCitl_Rn4",
+"김연자 아모르 파티": "OzAZIxkBZso",
+"나훈아 테스형!": "8cNz9awcVqg",
+"박지현 녹아 버려요": "57FZYFGriGA",
+"홍진영 오늘 밤에": "lxAz6ASZNkI",
+"장윤정 목포행 완행열차": "89yRoGEnlEQ",
+"장윤정 사랑 참": "MNTzt1SJADA",
+"조항조 거짓말": "fL_oM9knsRI",
+"영탁 니가 왜 거기서 나와 (Narr. 고은아)": "_-6W_DGAEsE",
+"금잔디 오라버니": "DYfjG3jhA64",
+"영탁 막걸리 한잔": "npXaoOA2yS0",
+"홍진영 산다는 건 (Cheer Up)": "RYV1s0ylNFM",
+"진미령 미운사랑": "7Uu_K0R3yuY",
+"송가인 서울의 달": "Id9FpbKA40U",
+"정동원 (JD1) 고리": "ymsc-Y19MTk",
+"장민호 내 이름 아시죠": "-zYhlQn6yVI",
+"장윤정 하늘에": "7PFdhwBc2dw",
+"정동원 (JD1) 뱃놀이": "HpgGJyEE_20",
+"조항조 남자라는 이유로": "sUOy3aOTPZ4",
+"진성 보릿고개": "Gw2g8JHzOtE",
+"정동원 (JD1) 잘가요 내사랑": "05un-yeeQ4I",
+"나훈아 사내": "bR1x1bu5IHM",
+"영탁 찐이야": "dNUncvc6mcM",
+"정동원 (JD1) 물망초": "9_kOOA1OrZA",
+"정동원 (JD1) Easy Lover": "ncFqMb_I-g4",
+"대성 날 봐, 귀순": "E9MtRQ-Xex8",
+"조선힙합 세월": "mFw-enX5gbQ",
+"장윤정 꽃": "cwOnpWfsQ_s",
+"장윤정 돼지토끼": "yZOGnRcTjRQ",
+"장윤정 너 떠난후에": "2rMk1HHjKlw",
+"정동원 (JD1) 사랑을 고백할 나이": "-wVesCiPo6s",
+"장윤정 옆집누나": "Ih09EaHyv7g",
+"장민호 남자는 말합니다": "1FaA5j8DCqw",
+"박군 한잔해": "3N5g9BgM1To"
 }
 }
