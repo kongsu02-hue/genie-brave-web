@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>뮤직 차트 플레이어</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0b1d23);--top:#0f3b46;--ink:light-dark(#14222a,#e9f1f2);--mut:light-dark(#5b6b72,#9fb3b8);--acc:#ff6a2b;--card:light-dark(#fff,#13262c);--line:light-dark(#e3e6e8,#24373d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans KR",system-ui,sans-serif}
+header{background:var(--top);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:5}
+.vid{width:min(100%,calc(30vh*16/9));margin-inline:auto}
+.in{max-width:900px;margin:0 auto}
+h1{margin:0;font-size:22px;font-weight:900}
+.upd{font-size:13px;opacity:.75}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;margin-top:12px}
+.vid>*{position:absolute;inset:0;width:100%;height:100%}
+.now{margin-top:10px;font-weight:700}.now small{display:block;font-weight:400;opacity:.8}
+.ctl{display:flex;gap:8px;margin-top:10px}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:12px}
+button{border:0;padding:0 14px;cursor:pointer;background:light-dark(#e8eef0,#22363c);color:var(--ink)}
+header button{background:#ffffff22;color:#fff;flex:1}
+header button.big{background:var(--acc)}
+.go{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border-radius:12px;background:#fff;color:#0f3b46;font-weight:700;text-decoration:none;padding:0 12px;text-align:center}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{padding:12px 16px 40px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pick select,.pick input{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
+.pick .on{background:var(--acc);color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0;font-size:14px;color:var(--mut)}
+.opts label{display:flex;gap:6px;align-items:center}
+input[type=checkbox]{width:20px;height:20px;min-height:0;accent-color:var(--acc)}
+.st{font-size:13px;color:var(--mut);margin:6px 0}
+ol{list-style:none;margin:0;padding:0;background:var(--card);border-radius:14px;overflow:hidden}
+li{display:flex;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+li .n{color:var(--mut);width:28px;text-align:right;flex:none}
+li.cur{color:var(--acc);font-weight:700}
+li small{color:var(--mut)}
+@media(max-width:560px){.pick{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="in">
+ <h1>뮤직 차트 플레이어</h1><div class="upd" id="upd">차트 불러오는 중…</div>
+ <div class="vid"><div id="yt"></div></div>
+ <div class="now" id="now">곡을 고르면 재생됩니다<small></small></div>
+ <a id="ytgo" class="go" href="#" target="_blank" rel="noopener">▶ 광고 없이 유튜브에서 이어 듣기 (현재 곡부터 50곡)</a>
+ <div class="ctl"><button id="prev" aria-label="이전 곡">⏮ 이전</button><button id="tog" class="big" aria-label="재생/일시정지">▶ 재생</button><button id="next" aria-label="다음 곡">다음 ⏭</button></div>
+</div></header>
+<main class="in">
+ <div class="pick">
+  <button id="mon">월간 Top100</button>
+  <select id="gen" aria-label="장르별"><option value="">장르별 선택</option></select>
+  <select id="art" aria-label="가수별"><option value="">가수별 선택</option></select>
+ </div>
+ <div class="opts">
+  <label><input type="checkbox" id="auto"> 페이지 열면 자동 재생 (마지막 차트 이어서)</label>
+  <label><input type="checkbox" id="shuf"> 섞어서 재생</label>
+ </div>
+ <div class="st">화면을 끄거나 다른 앱을 써도 계속 들으려면 브레이브 설정 → 미디어 → <b>백그라운드 재생</b>을 켜고, 주소창에 <b>brave://flags</b> 입력 → "background video" 검색 → <b>Enabled</b>로 바꾼 뒤 브레이브를 다시 시작하세요. 재생을 시작할 때 화면을 한 번 눌러 주셔야 합니다. 이 탭을 닫으면 멈춥니다. 광고가 보이면 위의 <b>광고 없이 유튜브에서 이어 듣기</b>를 누르세요. 유튜브 사이트에서 재생목록으로 열려 브레이브 광고 차단이 그대로 적용되고, 곡이 끝나면 다음 곡으로 넘어갑니다.</div>
+ <input id="find" placeholder="전체 차트에서 가수·제목 찾기 (예: 아이유)" aria-label="검색" style="width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px">
+ <div class="st" id="st"></div>
+ <ol id="list"></ol>
+</main>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem('gp.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('gp.'+k,JSON.stringify(v))}catch(e){}}};
+let data={charts:[]},q=[],order=[],pos=-1,key='',player,ready=false,fails=0,pending=null,userPaused=false;
+const P=new URLSearchParams(location.search),KPOP=P.has('kpop')||P.has('app'),APP=window.Android;
+const src={"지니":"뮤직","멜론":"멜론","벅스":"벅스"};
+
+function setChart(k,start,autoplay){
+ let c,label;
+ if(k.startsWith('find:')){const w=k.slice(5).replace(/\s/g,'').toLowerCase();const seen=new Set();
+  q=data.charts.flatMap(c=>c.songs).filter(s=>(s.artist+s.title).replace(/\s/g,'').toLowerCase().includes(w)&&!seen.has(s.id)&&seen.add(s.id));label='검색 · '+k.slice(5)}
+ else{c=data.charts.find(x=>x.key===k);if(!c)return;q=c.songs;label=(c.key.startsWith('artist:')?'가수 · ':c.key.startsWith('genre:')?'장르 · ':'')+c.label+' · '+(src[c.source]||c.source||'')}
+ key=k;store.set('key',k);
+ order=q.map((_,i)=>i);if($('shuf').checked)for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+ $('st').textContent=label+' · '+q.length+'곡';
+ $('mon').classList.toggle('on',k==='monthly'||k==='kpop');
+ $('gen').value=k.startsWith('genre:')?k:'';$('art').value=k.startsWith('artist:')?k:'';
+ pos=-1;render();
+ if(autoplay&&q.length)play(Math.min(start||0,q.length-1));
+}
+function ytLink(){
+ const start=Math.max(pos,0),ids=[];for(let k=0;k<order.length&&ids.length<50;k++)ids.push(q[order[(start+k)%order.length]].id);
+ $('ytgo').href=ids.length?'https://www.youtube.com/watch_videos?video_ids='+ids.join(','):'#';
+}
+function render(){
+ ytLink();const cur=order[pos];
+ $('list').innerHTML=q.map((s,i)=>`<li data-i="${i}" class="${i===cur?'cur':''}"><span class="n">${i+1}</span><span>${i===cur?'▶ ':''}${esc(s.title)} <small>${esc(s.artist)}</small></span></li>`).join('');
+}
+function play(p){
+ if(!q.length)return;userPaused=false;pos=(p%order.length+order.length)%order.length;const s=q[order[pos]];
+ store.set('pos',pos);
+ $('now').innerHTML=`${esc(s.title)}<small>${esc(s.artist)} · ${pos+1}/${q.length}</small>`;
+ document.title=s.title+' - '+s.artist;
+ if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:s.artist,album:$('st').textContent})}
+ if(ready)player.loadVideoById(s.id);else pending=s.id;
+ render();
+}
+const next=()=>play(pos+1),prev=()=>play(pos-1);
+// 안드로이드 앱 연동: 알림창 버튼 → appCmd, 곡 정보 → Android.onTrack
+window.appCmd=c=>{if(c==='next')next();else if(c==='prev')prev();else if(c==='play')(pos<0?setChart(key||'kpop',0,true):playU());else if(c==='pause')pauseU();else if(c==='toggle')$('tog').click()};
+const report=(playing)=>{try{if(APP&&pos>=0){const s=q[order[pos]];APP.onTrack(s.title,s.artist,!!playing)}}catch(e){}};
+const pauseU=()=>{userPaused=true;ready&&player.pauseVideo()},playU=()=>{userPaused=false;ready&&player.playVideo()};
+// 화면이 꺼지거나 다른 앱으로 가서 브라우저가 멈추면 다시 재생 (사용자가 멈춘 경우는 제외)
+const keepAlive=()=>{if(!ready||userPaused||pos<0)return;const st=player.getPlayerState();if(st===2||st===-1||st===5)player.playVideo()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){setTimeout(keepAlive,400);setTimeout(keepAlive,1500)}});
+setInterval(()=>{if(document.hidden)keepAlive()},3000);
+// 무음 오디오를 계속 틀어 두어 브라우저가 탭을 '소리 나는 탭'으로 보고 잠재우지 않게 함
+let silent=null;
+function startSilent(){
+ if(silent)return;
+ try{
+  const sr=8000,n=sr*2,b=new ArrayBuffer(44+n*2),v=new DataView(b);
+  const w=(o,t)=>[...t].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));
+  w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
+  for(let i=0;i<n;i++)v.setInt16(44+i*2,(i%2?1:-1),true);
+  silent=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/wav'})));silent.loop=true;silent.volume=0.01;
+  silent.play().catch(()=>{silent=null});
+ }catch(e){silent=null}
+}
+document.addEventListener('click',startSilent,{capture:true});
+document.addEventListener('touchend',startSilent,{capture:true});
+window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',playerVars:{playsinline:1,rel:0},events:{
+ onReady(){ready=true;if(pending){player.loadVideoById(pending);pending=null}},
+ onStateChange(e){if(e.data===YT.PlayerState.ENDED)next();if(e.data===YT.PlayerState.PLAYING){fails=0;$('tog').textContent='⏸ 정지';report(true)}if(e.data===YT.PlayerState.PAUSED){$('tog').textContent='▶ 재생';report(false)}},
+ onError(){if(++fails<5){$('st').textContent='재생할 수 없는 영상 → 다음 곡';setTimeout(next,800)}}}})};
+if('mediaSession' in navigator){const ms=navigator.mediaSession;ms.setActionHandler('nexttrack',next);ms.setActionHandler('previoustrack',prev);ms.setActionHandler('play',playU);ms.setActionHandler('pause',pauseU)}
+$('next').onclick=next;$('prev').onclick=prev;
+$('tog').onclick=()=>{if(!ready)return;if(pos<0)return setChart(key||'monthly',0,true);player.getPlayerState()===1?pauseU():playU()};
+$('mon').onclick=()=>setChart(KPOP&&data.charts.some(c=>c.key==='kpop'&&c.songs.length)?'kpop':'monthly',0,true);
+$('gen').onchange=e=>e.target.value&&setChart(e.target.value,0,true);
+$('art').onchange=e=>e.target.value&&setChart(e.target.value,0,true);
+$('find').onkeydown=e=>{if(e.key==='Enter'&&e.target.value.trim())setChart('find:'+e.target.value.trim(),0,true)};
+if(APP){$('ytgo').style.display='none';document.querySelectorAll('.st b').forEach(b=>b.closest('.st').style.display='none')}
+$('ytgo').onclick=()=>{if(ready&&pos>=0)pauseU()};
+$('list').onclick=e=>{const li=e.target.closest('li');if(li)play(order.indexOf(+li.dataset.i))};
+$('auto').checked=store.get('auto',true);$('auto').onchange=e=>store.set('auto',e.target.checked);
+$('shuf').checked=store.get('shuf',false);$('shuf').onchange=e=>{store.set('shuf',e.target.checked);if(key)setChart(key,0,false)};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='n'||e.key==='ArrowRight')next();if(e.key==='p'||e.key==='ArrowLeft')prev()});
+fetch('charts.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+ data=d;$('upd').textContent='차트 업데이트: '+d.updated+' (매일 오전 6시)';
+ const g=d.charts.filter(c=>c.key.startsWith('genre:')&&c.songs.length&&(!KPOP||c.key.startsWith('genre:가요'))),a=d.charts.filter(c=>c.key.startsWith('artist:')&&c.songs.length);
+ $('gen').innerHTML+=g.map(c=>`<option value="${esc(c.key)}">${esc(c.label)}</option>`).join('');
+ $('art').innerHTML+=a.map(c=>`<option value="${esc(c.key)}">${esc(c.label)}</option>`).join('');
+ const def=KPOP&&d.charts.some(c=>c.key==='kpop'&&c.songs.length)?'kpop':'monthly';
+ if(KPOP){$('mon').textContent='가요 Top100';document.querySelector('h1').textContent='뮤직 · 가요';}
+ const k=store.get('key',def);
+ setChart((data.charts.some(c=>c.key===k)&&(!KPOP||k!=='monthly'))||k.startsWith('find:')?k:def,store.get('pos',0),$('auto').checked);
+}).catch(e=>{$('upd').textContent='차트 파일을 못 읽었어요: '+e.message});
+}</script>
+</body></html>
